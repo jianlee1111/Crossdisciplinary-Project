@@ -1,6 +1,7 @@
 // 1단계: FSR + 10k 분압, A0 읽기 (UNO R4 Minima)  -- 컴파일/실행 검증 안 됨
+
 void setup() {
-  Serial.begin(115200);
+  Serial.begin(115200);  
   analogReadResolution(14);          // R4는 기본 10bit, 14bit로 올림 (0~16383)
 }
 void loop() {
