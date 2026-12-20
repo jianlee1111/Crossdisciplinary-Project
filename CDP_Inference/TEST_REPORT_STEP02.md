@@ -1,0 +1,12 @@
+# STEP 02 offline test report
+- STEP01 model runtime: user-provided Windows log PASS (18 predictions; core smoke, content 12/12 parity).
+- STEP01 original model files (5/5), model contracts, registry: unchanged.
+- Original src(3).zip binary decoder and CSV writer: byte-for-byte unchanged.
+- Static audit: PASS after STEP02 config changes.
+- Python compile: PASS.
+- Offline unittest: 14/14 PASS (synthetic nominal capture, schedule boundaries, clock wrap/reset, trial IDs, robot input/duplicate/missing/malformed/multiple, raw tamper, incomplete).
+- 8,000 nominal samples across all nine windows: exact counts; original five CSV headers retained.
+- 72 archived Robot CSV files in data(3).zip: structural parser acceptance 72/72 with temporary receipt fixtures. This checks file compatibility only, not robot identity or final prediction eligibility.
+- Qt/pyserial packages absent in test environment. No actual GUI, Arduino, or real-time load test executed.
+- No model fitting or prediction in STEP02. No deployment authorization.
+- Synthetic test data and temporary receipt fixtures excluded from package.

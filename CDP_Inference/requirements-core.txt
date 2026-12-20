@@ -1,0 +1,6 @@
+# Recorded core runtime versions; use existing training environment when possible.
+# Python 3.13.17. SciPy version was not recorded in the original export.
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+joblib==1.6.0
