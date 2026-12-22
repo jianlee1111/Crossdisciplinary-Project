@@ -1,0 +1,199 @@
+{
+  "trial_id": "T013",
+  "state": "INCOMPLETE",
+  "protocol_id": "P002",
+  "schedule_sha256": "c08d3033a0780520a4158f967e41bce11f51b81bd77bb51c28565c63c0d8e879",
+  "duration_s": 159.8,
+  "piezo_channel": "piezo1",
+  "piezo_placement": "POS_V2",
+  "clock_basis": "arduino_unwrapped_plus_minimum_pc_arrival_offset",
+  "robot_synchronized": false,
+  "started_utc": "2026-12-20T13:58:07.521115+00:00",
+  "finished_utc": "2026-12-20T13:58:36.478835+00:00",
+  "capture_completed": false,
+  "reason": "User stopped",
+  "received": {
+    "B": 5800,
+    "C": 14499,
+    "A": 1450,
+    "T": 116
+  },
+  "saved": {
+    "temperature": 0,
+    "material_imu": 0,
+    "material_fsr": 0,
+    "content": 0,
+    "stiffness_fsr": 0
+  },
+  "invalid_temperature_skipped": 0,
+  "windows": [
+    {
+      "output": "temperature",
+      "phase": "temp_baseline",
+      "start_s": 37.5,
+      "end_s": 42.5,
+      "stream": "T",
+      "nominal_samples": 20,
+      "actual_samples": 0,
+      "coverage": 0.0,
+      "status": "REVIEW"
+    },
+    {
+      "output": "temperature",
+      "phase": "temp_contact",
+      "start_s": 42.5,
+      "end_s": 62.5,
+      "stream": "T",
+      "nominal_samples": 80,
+      "actual_samples": 0,
+      "coverage": 0.0,
+      "status": "REVIEW"
+    },
+    {
+      "output": "stiffness_fsr",
+      "phase": "squeeze",
+      "start_s": 62.5,
+      "end_s": 70.5,
+      "stream": "A",
+      "nominal_samples": 400,
+      "actual_samples": 0,
+      "coverage": 0.0,
+      "status": "REVIEW"
+    },
+    {
+      "output": "material_fsr",
+      "phase": "rub_settle",
+      "start_s": 98.9,
+      "end_s": 99.9,
+      "stream": "A",
+      "nominal_samples": 50,
+      "actual_samples": 0,
+      "coverage": 0.0,
+      "status": "REVIEW"
+    },
+    {
+      "output": "material_imu",
+      "phase": "rub_settle",
+      "start_s": 98.9,
+      "end_s": 99.9,
+      "stream": "B",
+      "nominal_samples": 200,
+      "actual_samples": 0,
+      "coverage": 0.0,
+      "status": "REVIEW"
+    },
+    {
+      "output": "material_fsr",
+      "phase": "rub",
+      "start_s": 99.9,
+      "end_s": 117.9,
+      "stream": "A",
+      "nominal_samples": 900,
+      "actual_samples": 0,
+      "coverage": 0.0,
+      "status": "REVIEW"
+    },
+    {
+      "output": "material_imu",
+      "phase": "rub",
+      "start_s": 99.9,
+      "end_s": 117.9,
+      "stream": "B",
+      "nominal_samples": 3600,
+      "actual_samples": 0,
+      "coverage": 0.0,
+      "status": "REVIEW"
+    },
+    {
+      "output": "content",
+      "phase": "shake",
+      "start_s": 139.3,
+      "end_s": 142.8,
+      "stream": "C",
+      "nominal_samples": 1750,
+      "actual_samples": 0,
+      "coverage": 0.0,
+      "status": "REVIEW"
+    },
+    {
+      "output": "content",
+      "phase": "shake_stop",
+      "start_s": 142.8,
+      "end_s": 144.8,
+      "stream": "C",
+      "nominal_samples": 1000,
+      "actual_samples": 0,
+      "coverage": 0.0,
+      "status": "REVIEW"
+    }
+  ],
+  "decoder_delta": {
+    "crc_errors": 0,
+    "sequence_gaps": 0,
+    "resync_bytes": 0
+  },
+  "clock_resets": 0,
+  "latest_firmware_stats": {
+    "A": {
+      "sensor_type": "S",
+      "time_us": 317000027,
+      "sequence": 236639,
+      "flags": 1,
+      "stream": "A",
+      "measured": 250,
+      "missed": 0,
+      "max_late_us": 480,
+      "queue_drops": 0,
+      "receive_time_s": 83056.6842857
+    },
+    "B": {
+      "sensor_type": "S",
+      "time_us": 317000083,
+      "sequence": 236640,
+      "flags": 2,
+      "stream": "B",
+      "measured": 1000,
+      "missed": 0,
+      "max_late_us": 287,
+      "queue_drops": 0,
+      "receive_time_s": 83056.6849493
+    },
+    "C": {
+      "sensor_type": "S",
+      "time_us": 317000137,
+      "sequence": 236641,
+      "flags": 3,
+      "stream": "C",
+      "measured": 2500,
+      "missed": 0,
+      "max_late_us": 581,
+      "queue_drops": 0,
+      "receive_time_s": 83056.6849493
+    },
+    "T": {
+      "sensor_type": "S",
+      "time_us": 317000190,
+      "sequence": 236642,
+      "flags": 4,
+      "stream": "T",
+      "measured": 20,
+      "missed": 0,
+      "max_late_us": 559,
+      "queue_drops": 0,
+      "receive_time_s": 83056.6851902
+    },
+    "D": {
+      "sensor_type": "D",
+      "time_us": 317000244,
+      "sequence": 236643,
+      "flags": 0,
+      "imu_update_max_us": 127,
+      "queue_high_water": 8,
+      "queue_count": 4,
+      "dropped_meta": 10,
+      "receive_time_s": 83056.6851902
+    }
+  },
+  "raw_sha256": {},
+  "quality_policy": "Counts are diagnostics only; model-specific gating is STEP03."
+}

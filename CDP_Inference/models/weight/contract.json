@@ -1,0 +1,89 @@
+{
+  "target": "weight",
+  "source_run": "20261212T105813_242757Z_10a4561d",
+  "source_path": "weight_alternative/weight_joint_candidate.joblib",
+  "input_columns": [
+    "joint4_effort_mean",
+    "joint4_effort_std",
+    "joint4_effort_max",
+    "joint4_lift_effort_peak",
+    "joint4_effort_delta_mean",
+    "joint4_effort_delta_rms"
+  ],
+  "runtime": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "view": "W2_RAW_MATCHED",
+  "model": "joint4_ridge",
+  "unit": "g",
+  "status": "POST_TEST_EXPLORATORY_NOT_INDEPENDENTLY_CONFIRMED",
+  "format": "pipeline_dict",
+  "model_sha256": "f148a440044f62f0f92cb3bf52c9bd4259ee51f0a2a34ca57ce2eb68d8133dd0",
+  "fallback": "abstain",
+  "required_columns": [
+    "joint4_effort_mean",
+    "joint4_effort_std",
+    "joint4_effort_max",
+    "joint4_lift_effort_peak",
+    "joint4_effort_delta_mean",
+    "joint4_effort_delta_rms"
+  ],
+  "processing": {
+    "target": "mass_g",
+    "unit": "g",
+    "config": {
+      "combo": "W2",
+      "profile": "RAW_MATCHED",
+      "algo": "ridge",
+      "param": 1.0,
+      "k": 6
+    },
+    "channels": [
+      "joint4"
+    ],
+    "raw_columns": {
+      "joint4": "joint4_eff"
+    },
+    "phase_order": [
+      "regrip_hold",
+      "lift",
+      "lift_hold"
+    ],
+    "timestamp_column": "robot_time_s",
+    "nominal_hz": 50,
+    "effort_units": "unverified_logged_units",
+    "median_samples": 5,
+    "gap_seconds": 0.06,
+    "gap_rule": "split continuous runs when gap exceeds 3 nominal sample periods (with existing numerical tolerance)",
+    "filter_minimum_coverage": 0.8,
+    "minimum_matched_phase_samples": 2,
+    "raw_matched_policy": "unfiltered interior samples of full median windows, separately for each phase and uninterrupted segment; recompute feature baseline from matched regrip_hold samples",
+    "baseline": "mean of regrip_hold; not unloaded",
+    "padding": false,
+    "interpolation": false,
+    "resampling": false,
+    "feature_order": [
+      "joint4_effort_mean",
+      "joint4_effort_std",
+      "joint4_effort_max",
+      "joint4_lift_effort_peak",
+      "joint4_effort_delta_mean",
+      "joint4_effort_delta_rms"
+    ],
+    "feature_extractor": "src.signal_processing.alternative_core.weight_features",
+    "transform": "use the fitted pipeline; do not refit scaler, selector or regressor",
+    "missing_policy": "abstain if selected channels, identity or feature support invalid; no implicit fallback",
+    "source_sha256": {
+      "src/signal_processing/alternative_core.py": "40fce36e70bb540bd971f977fe516afecee3c33700457d4b6e2c05c2ef94d5a9",
+      "configs/processing_profiles.py": "c1542caa23cfc982196e55a0f211c046d07671891759fc893e19db0e86b8f779",
+      "src/preprocessing/weight_joint_preprocessing.py": "d90fa7ffba94c24ad678c21b3518cf0270f1302472bb25fbd67fad382736a7fb",
+      "src/feature_extraction/weight_joint_features.py": "b936ea489f5e0d2f975dc3e34de166bf1554b833de5d73ad5c6bba86071dcb16",
+      "src/training/profile_weight_joint_development.py": "d928c4cf8cf0d6f0715b4307d1d4d3a94b0839b0de70cd3d9b275b10dadab9f4",
+      "src/training/profile_weight_joint_evaluation.py": "f4be2f9dbc522aeb2ddf9b198d7398cbbbed7fa639de2bfe004213b9932230b2"
+    }
+  }
+}

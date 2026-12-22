@@ -1,0 +1,69 @@
+{
+  "version": "extended_inference_contract_v2",
+  "previous_contract": "previous_export/extended_inference_contract.json",
+  "previous_contract_path_base": "previous_export/",
+  "default_temperature_mode": "cup",
+  "available_temperature_modes": [
+    "cup",
+    "material",
+    "compare"
+  ],
+  "default_weight_mode": "original",
+  "available_weight_modes": [
+    "original",
+    "new",
+    "compare"
+  ],
+  "original_weight_bundle": "previous_export/original/exploratory/weight__ALL__pooled.joblib",
+  "original_weight_sha256": "f1d1fb108eb0dfbc25ac31efd01fd5edac3a0c449888de161e1b6080d93cee3e",
+  "new_weight_bundle": "weight_alternative/weight_joint_candidate.joblib",
+  "new_weight_sha256": "f148a440044f62f0f92cb3bf52c9bd4259ee51f0a2a34ca57ce2eb68d8133dd0",
+  "new_weight_schema": "weight_alternative/weight_feature_schema.json",
+  "new_weight_status": "POST_TEST_EXPLORATORY_NOT_INDEPENDENTLY_CONFIRMED",
+  "weight_config": {
+    "combo": "W2",
+    "profile": "RAW_MATCHED",
+    "algo": "ridge",
+    "param": 1.0,
+    "k": 6
+  },
+  "weight_feature_order": [
+    "joint4_effort_mean",
+    "joint4_effort_std",
+    "joint4_effort_max",
+    "joint4_lift_effort_peak",
+    "joint4_effort_delta_mean",
+    "joint4_effort_delta_rms"
+  ],
+  "weight_compare_policy": "emit separate predictions and status; no averaging or automatic switching",
+  "weight_missing_policy": "abstain independently; never use known mass or true labels as inputs",
+  "robot_gate": "preserve original identity policy in research; live quality/identity policy must be implemented and verified before deployment",
+  "recorded_runtimes": {
+    "original": {
+      "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.5",
+      "sklearn": "1.9.1",
+      "joblib": "1.6.0"
+    },
+    "material_temperature": {
+      "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+      "sklearn": "1.9.1",
+      "numpy": "2.5.5",
+      "joblib": "1.6.0"
+    },
+    "weight": {
+      "python": "3.13.17",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "sklearn": "1.9.1",
+      "joblib": "1.6.0"
+    }
+  },
+  "single_runtime_compatible": true,
+  "runtime_comparison": "shared Python version, NumPy, sklearn, joblib; pandas recorded for weight only; not a load test",
+  "independent_confirmation": false,
+  "model_refit": false,
+  "model_reselected": false,
+  "deployment_authorized": false,
+  "inference_implemented": false
+}

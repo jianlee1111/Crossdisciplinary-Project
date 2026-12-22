@@ -1,0 +1,23 @@
+{
+  "source_export_run": "20261212T105813_242757Z_10a4561d",
+  "source_export_artifacts_verified": 33,
+  "weight_source_files_verified": 6,
+  "temperature_training_source_hash_match": true,
+  "content_training_artifacts_verified": 9,
+  "content_training_code_files_verified": 32,
+  "content_golden_test_cases": 12,
+  "content_golden_predictions_verified_against_manifest": true,
+  "core_fixture_scope": "archived numeric input smoke only; no matching final prediction parity claimed",
+  "schedule_default_matches_archived_receipts": 72,
+  "schedule_archived_receipt_count": 72,
+  "schedule_source": "configs(4).zip DEFAULT_CONFIG; data(3).zip receipts",
+  "current_schedule_json_supplied": false,
+  "effective_piezo_stream": "C",
+  "piezo_channel": "piezo1",
+  "placement": "POS_V2",
+  "shake_user_confirmation": "same motion/speed, changed Piezo placement retained",
+  "runtime_strategy": "separate exact recorded runtimes, no cross-version deserialization",
+  "model_refit": false,
+  "deployment_authorized": false,
+  "source_project_modified": false
+}

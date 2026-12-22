@@ -1,0 +1,2 @@
+﻿trial_id,run_id,time_utc,coverage,temperature,temperature_status,material,material_status,content,content_status,stiffness,stiffness_status,weight,weight_status
+T007,20261216T061740_464836Z_c150da43,2026-12-16T06:17:40.463543+00:00,5,51.61076178270481,PREDICTED,Filament B,PREDICTED,Water,PREDICTED,Filament A,PREDICTED,38.31815315427951,PREDICTED

@@ -1,0 +1,15 @@
+{
+  "version": "content_research_v1",
+  "adc_max": 16383,
+  "min_hz": 475,
+  "max_hz": 525,
+  "min_phase_coverage": 0.8,
+  "max_phase_coverage": 1.2,
+  "max_rail_fraction": 0.05,
+  "max_gap_s": 0.006,
+  "min_train_matched_fraction": 0.8,
+  "notch_hz": 60.0,
+  "notch_q": 30.0,
+  "seed": 42,
+  "reference": {"source_run": "20261206T175128_911816Z_b50c523c", "model": "random_forest", "n_estimators": 64, "max_depth": 4, "min_samples_leaf": 4, "old_validation_macro_f1": 0.3481481481481481, "old_test_macro_f1": 0.27705627705627706}
+}

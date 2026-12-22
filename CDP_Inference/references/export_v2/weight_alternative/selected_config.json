@@ -1,0 +1,20 @@
+{
+  "config": {
+    "combo": "W2",
+    "profile": "RAW_MATCHED",
+    "algo": "ridge",
+    "param": 1.0,
+    "k": 6
+  },
+  "input_columns": [
+    "joint4_effort_mean",
+    "joint4_effort_std",
+    "joint4_effort_max",
+    "joint4_lift_effort_peak",
+    "joint4_effort_delta_mean",
+    "joint4_effort_delta_rms"
+  ],
+  "selection_rule": "within 0.10g of minimum inner MAE: fewer channels, fewer selected features, simpler algorithm",
+  "fit_trials": 42,
+  "fit_components": 8
+}

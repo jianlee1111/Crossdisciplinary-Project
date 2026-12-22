@@ -1,0 +1,497 @@
+{
+  "source_hashes": {
+    "acquisition_receipt.json": "d6e631c5024cbe1328938e12368e526e470aa1cd5e2103c57990b0243968b2ff",
+    "temperature\\T006_temperature.csv": "cf2f705cf6cc63896bedf18c5abc3790249359c2c90aa81d936464f033386e84",
+    "material\\T006_material_imu.csv": "e68d16547cf08fc68d0fa97c0fb4ce0d12ee8ac17467561de2092984d76c42ff",
+    "material\\T006_material_fsr.csv": "fa262f57ecc18683d674611204cfe92e13dae5786404c49e52fd0cbc353d0818",
+    "stiffness\\T006_stiffness_fsr.csv": "44251e3a1265fb9d542731c850c3c90e1141e5153bfe66e661604c9d21c01d83",
+    "content\\T006_content.csv": "c84f1afed3fcaa4ddf39aad9b27b32fb1c7da042650b70976ed3cf82e7871e79",
+    "robot_receipt.json": "168b1f37ba77ef85e6d99804a38250042facd9eff8a49dd746c08b7355d53665",
+    "robot\\trial_20261216_051834.csv": "c2ecdbc79619d8d7b0832524b1d029e7579552f48ccff3be9c8c366a6043e916"
+  },
+  "sensor_errors": {},
+  "features": {
+    "temperature": {
+      "status": "READY",
+      "reason": "",
+      "columns": [
+        "T0",
+        "deltaT5",
+        "deltaT15",
+        "slope_0_5",
+        "slope_10_15",
+        "deltaT_contact_end",
+        "contact_delta_auc",
+        "contact_last5_mean",
+        "contact_max_abs_rate"
+      ],
+      "diagnostics": {
+        "T0": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "deltaT5": {
+          "status": "REVIEW",
+          "reason": "Local linear bracket estimate; no extrapolation"
+        },
+        "deltaT15": {
+          "status": "REVIEW",
+          "reason": "Local linear bracket estimate; no extrapolation"
+        },
+        "slope_0_5": {
+          "status": "REVIEW",
+          "reason": "Observed slope window [0,4.75]s, not exact endpoints"
+        },
+        "slope_10_15": {
+          "status": "REVIEW",
+          "reason": "Observed slope window [10.0001,14.75]s, not exact endpoints"
+        },
+        "deltaT_contact_end": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "contact_delta_auc": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "contact_last5_mean": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "contact_max_abs_rate": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        }
+      }
+    },
+    "material": {
+      "status": "READY",
+      "reason": "",
+      "columns": [
+        "acc_rms",
+        "acc_peak"
+      ],
+      "diagnostics": {
+        "acc_baseline_norm": 2.0444884905765535,
+        "gyro_baseline_norm": 0.6309193688578593,
+        "baseline_samples": 200,
+        "rub_samples": 3600
+      }
+    },
+    "stiffness": {
+      "status": "READY",
+      "reason": "",
+      "columns": [
+        "fsr_delta",
+        "fsr_max",
+        "fsr_mean",
+        "fsr_std",
+        "fsr_slope",
+        "fsr_auc",
+        "position_delta",
+        "position_range",
+        "gripper_effort_mean",
+        "gripper_effort_max",
+        "gripper_effort_std",
+        "stiffness_proxy"
+      ],
+      "diagnostics": {
+        "fsr_delta": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "fsr_max": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "fsr_mean": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "fsr_std": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "fsr_slope": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "fsr_auc": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "position_delta": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "position_range": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "gripper_effort_mean": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "gripper_effort_max": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "gripper_effort_std": {
+          "status": "READY",
+          "reason": "Calculation conditions met"
+        },
+        "stiffness_proxy": {
+          "status": "REVIEW",
+          "reason": "Closing-positive convention follows preprocessing; physical displacement calibration and contact onset not verified."
+        },
+        "alignment": {
+          "offset_ms": 0,
+          "max_abs_gap_ms": 27.0,
+          "physical_synchronization_verified": false
+        }
+      }
+    },
+    "weight": {
+      "status": "READY",
+      "reason": "",
+      "columns": [
+        "joint4_effort_mean",
+        "joint4_effort_std",
+        "joint4_effort_max",
+        "joint4_lift_effort_peak",
+        "joint4_effort_delta_mean",
+        "joint4_effort_delta_rms"
+      ],
+      "diagnostics": {
+        "regrip_hold": 0.96,
+        "lift": 0.9866666666666667,
+        "lift_hold": 0.9733333333333334,
+        "smoothing_support_valid": true,
+        "support_threshold_used": 0.8,
+        "demo_relaxation_used": false
+      }
+    },
+    "content": {
+      "status": "READY",
+      "reason": "",
+      "columns": [
+        "shake_dominant_frequency_welch_v1",
+        "shake_spectral_centroid_welch_v1",
+        "shake_spectral_entropy_welch_v1",
+        "shake_band_50_150_fraction_welch_v1",
+        "stop_dominant_frequency_welch_v1",
+        "stop_spectral_centroid_welch_v1",
+        "stop_band_5_50_fraction_welch_v1"
+      ],
+      "diagnostics": {
+        "quality": [
+          {
+            "trial_id": "T006",
+            "phase": "shake",
+            "samples": 1750,
+            "median_hz": 500.0,
+            "coverage": 1.0,
+            "max_gap_ms": 2.9160000000000004,
+            "gaps": 0,
+            "rail_fraction": 0.0,
+            "ac_rms": 195.73978716945325,
+            "status": "PASS",
+            "reason": ""
+          },
+          {
+            "trial_id": "T006",
+            "phase": "shake_stop",
+            "samples": 1000,
+            "median_hz": 500.0,
+            "coverage": 1.0,
+            "max_gap_ms": 3.427,
+            "gaps": 0,
+            "rail_fraction": 0.0,
+            "ac_rms": 191.11553485784458,
+            "status": "PASS",
+            "reason": ""
+          }
+        ],
+        "spectrum": [
+          {
+            "profile": "FREQ_BASELINE",
+            "phase": "shake",
+            "windows": 6,
+            "segments": 1,
+            "covered_s": 3.498
+          },
+          {
+            "profile": "FREQ_BASELINE",
+            "phase": "stop",
+            "windows": 3,
+            "segments": 1,
+            "covered_s": 1.998
+          }
+        ],
+        "host_clock_shift_ms": -91800,
+        "host_clock_boundary_corrections": [
+          {
+            "phase": "shake",
+            "row_index": 1749,
+            "original_host_ms": 142800,
+            "translated_host_ms": 51000,
+            "adjusted_host_ms": 50999
+          },
+          {
+            "phase": "shake_stop",
+            "row_index": 2749,
+            "original_host_ms": 144800,
+            "translated_host_ms": 53000,
+            "adjusted_host_ms": 52999
+          }
+        ]
+      }
+    }
+  },
+  "capture": {
+    "trial_id": "T006",
+    "state": "WAITING_ROBOT",
+    "protocol_id": "P002",
+    "schedule_sha256": "c08d3033a0780520a4158f967e41bce11f51b81bd77bb51c28565c63c0d8e879",
+    "duration_s": 159.8,
+    "piezo_channel": "piezo1",
+    "piezo_placement": "POS_V2",
+    "clock_basis": "arduino_unwrapped_plus_minimum_pc_arrival_offset",
+    "robot_synchronized": false,
+    "started_utc": "2026-12-16T05:18:34.383238+00:00",
+    "finished_utc": "2026-12-16T05:21:14.557385+00:00",
+    "capture_completed": true,
+    "reason": "",
+    "received": {
+      "C": 79845,
+      "B": 31950,
+      "A": 7989,
+      "T": 640
+    },
+    "saved": {
+      "temperature": 100,
+      "material_imu": 3800,
+      "material_fsr": 950,
+      "content": 2750,
+      "stiffness_fsr": 400
+    },
+    "invalid_temperature_skipped": 0,
+    "windows": [
+      {
+        "output": "temperature",
+        "phase": "temp_baseline",
+        "start_s": 37.5,
+        "end_s": 42.5,
+        "stream": "T",
+        "nominal_samples": 20,
+        "actual_samples": 20,
+        "coverage": 1.0,
+        "status": "PASS"
+      },
+      {
+        "output": "temperature",
+        "phase": "temp_contact",
+        "start_s": 42.5,
+        "end_s": 62.5,
+        "stream": "T",
+        "nominal_samples": 80,
+        "actual_samples": 80,
+        "coverage": 1.0,
+        "status": "PASS"
+      },
+      {
+        "output": "stiffness_fsr",
+        "phase": "squeeze",
+        "start_s": 62.5,
+        "end_s": 70.5,
+        "stream": "A",
+        "nominal_samples": 400,
+        "actual_samples": 400,
+        "coverage": 1.0,
+        "status": "PASS"
+      },
+      {
+        "output": "material_fsr",
+        "phase": "rub_settle",
+        "start_s": 98.9,
+        "end_s": 99.9,
+        "stream": "A",
+        "nominal_samples": 50,
+        "actual_samples": 50,
+        "coverage": 1.0,
+        "status": "PASS"
+      },
+      {
+        "output": "material_imu",
+        "phase": "rub_settle",
+        "start_s": 98.9,
+        "end_s": 99.9,
+        "stream": "B",
+        "nominal_samples": 200,
+        "actual_samples": 200,
+        "coverage": 1.0,
+        "status": "PASS"
+      },
+      {
+        "output": "material_fsr",
+        "phase": "rub",
+        "start_s": 99.9,
+        "end_s": 117.9,
+        "stream": "A",
+        "nominal_samples": 900,
+        "actual_samples": 900,
+        "coverage": 1.0,
+        "status": "PASS"
+      },
+      {
+        "output": "material_imu",
+        "phase": "rub",
+        "start_s": 99.9,
+        "end_s": 117.9,
+        "stream": "B",
+        "nominal_samples": 3600,
+        "actual_samples": 3600,
+        "coverage": 1.0,
+        "status": "PASS"
+      },
+      {
+        "output": "content",
+        "phase": "shake",
+        "start_s": 139.3,
+        "end_s": 142.8,
+        "stream": "C",
+        "nominal_samples": 1750,
+        "actual_samples": 1750,
+        "coverage": 1.0,
+        "status": "PASS"
+      },
+      {
+        "output": "content",
+        "phase": "shake_stop",
+        "start_s": 142.8,
+        "end_s": 144.8,
+        "stream": "C",
+        "nominal_samples": 1000,
+        "actual_samples": 1000,
+        "coverage": 1.0,
+        "status": "PASS"
+      }
+    ],
+    "decoder_delta": {
+      "crc_errors": 0,
+      "sequence_gaps": 0,
+      "resync_bytes": 0
+    },
+    "clock_resets": 0,
+    "latest_firmware_stats": {
+      "A": {
+        "sensor_type": "S",
+        "time_us": 262000020,
+        "sequence": 195071,
+        "flags": 1,
+        "stream": "A",
+        "measured": 250,
+        "missed": 0,
+        "max_late_us": 858,
+        "queue_drops": 0,
+        "receive_time_s": 373320.2505554
+      },
+      "B": {
+        "sensor_type": "S",
+        "time_us": 262000073,
+        "sequence": 195072,
+        "flags": 2,
+        "stream": "B",
+        "measured": 1000,
+        "missed": 0,
+        "max_late_us": 388,
+        "queue_drops": 0,
+        "receive_time_s": 373320.250978
+      },
+      "C": {
+        "sensor_type": "S",
+        "time_us": 262000127,
+        "sequence": 195073,
+        "flags": 3,
+        "stream": "C",
+        "measured": 2500,
+        "missed": 0,
+        "max_late_us": 906,
+        "queue_drops": 0,
+        "receive_time_s": 373320.250978
+      },
+      "T": {
+        "sensor_type": "S",
+        "time_us": 262000180,
+        "sequence": 195074,
+        "flags": 4,
+        "stream": "T",
+        "measured": 20,
+        "missed": 0,
+        "max_late_us": 808,
+        "queue_drops": 0,
+        "receive_time_s": 373320.250978
+      },
+      "D": {
+        "sensor_type": "D",
+        "time_us": 262000234,
+        "sequence": 195075,
+        "flags": 0,
+        "imu_update_max_us": 401,
+        "queue_high_water": 8,
+        "queue_count": 4,
+        "dropped_meta": 90,
+        "receive_time_s": 373320.2518623
+      }
+    },
+    "raw_sha256": {
+      "content\\T006_content.csv": "c84f1afed3fcaa4ddf39aad9b27b32fb1c7da042650b70976ed3cf82e7871e79",
+      "material\\T006_material_fsr.csv": "fa262f57ecc18683d674611204cfe92e13dae5786404c49e52fd0cbc353d0818",
+      "material\\T006_material_imu.csv": "e68d16547cf08fc68d0fa97c0fb4ce0d12ee8ac17467561de2092984d76c42ff",
+      "stiffness\\T006_stiffness_fsr.csv": "44251e3a1265fb9d542731c850c3c90e1141e5153bfe66e661604c9d21c01d83",
+      "temperature\\T006_temperature.csv": "cf2f705cf6cc63896bedf18c5abc3790249359c2c90aa81d936464f033386e84"
+    },
+    "quality_policy": "Counts are diagnostics only; model-specific gating is STEP03."
+  },
+  "robot": {
+    "file": "robot\\trial_20261216_051834.csv",
+    "sha256": "c2ecdbc79619d8d7b0832524b1d029e7579552f48ccff3be9c8c366a6043e916",
+    "imported_utc": "2026-12-16T05:22:19.523753+00:00",
+    "manual_identity_confirmation": true,
+    "robot_synchronized": false,
+    "phase_counts": {
+      "squeeze": 1000,
+      "regrip_hold": 100,
+      "lift": 300,
+      "lift_hold": 150
+    },
+    "finite_required_channel_counts": {
+      "squeeze": 1000,
+      "regrip_hold": 100,
+      "lift": 300,
+      "lift_hold": 150
+    },
+    "status": "ROBOT_ACCEPTED",
+    "warnings": [],
+    "prediction_authorized": false
+  },
+  "worker_runtime": {
+    "core": {
+      "python": "3.13.17",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "joblib": "1.6.0"
+    },
+    "content": {
+      "python": "3.13.17",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "sklearn": "1.10.0",
+      "joblib": "1.6.0"
+    }
+  },
+  "physical_synchronization_verified": false
+}

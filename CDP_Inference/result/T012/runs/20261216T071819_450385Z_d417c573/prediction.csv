@@ -1,0 +1,2 @@
+﻿trial_id,run_id,time_utc,coverage,temperature,temperature_status,material,material_status,content,content_status,stiffness,stiffness_status,weight,weight_status
+T012,20261216T071819_450385Z_d417c573,2026-12-16T07:18:19.449114+00:00,5,24.837899310639944,PREDICTED,Filament B,PREDICTED,Cooking Oil,PREDICTED,Filament B,PREDICTED,37.22536342714745,PREDICTED

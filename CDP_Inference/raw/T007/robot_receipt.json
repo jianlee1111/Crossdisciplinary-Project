@@ -1,0 +1,22 @@
+{
+  "file": "robot\\trial_20261216_052708.csv",
+  "sha256": "6af674ba5ed2ff60ac153dffe36936c13742ef8a95945c7e0e2906e071e14868",
+  "imported_utc": "2026-12-16T05:30:42.339908+00:00",
+  "manual_identity_confirmation": true,
+  "robot_synchronized": false,
+  "phase_counts": {
+    "squeeze": 997,
+    "regrip_hold": 94,
+    "lift": 300,
+    "lift_hold": 150
+  },
+  "finite_required_channel_counts": {
+    "squeeze": 997,
+    "regrip_hold": 94,
+    "lift": 300,
+    "lift_hold": 150
+  },
+  "status": "ROBOT_ACCEPTED",
+  "warnings": [],
+  "prediction_authorized": false
+}

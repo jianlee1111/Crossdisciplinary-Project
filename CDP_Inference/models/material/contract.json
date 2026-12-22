@@ -1,0 +1,30 @@
+{
+  "target": "material",
+  "source_run": "20261212T105813_242757Z_10a4561d",
+  "source_path": "previous_export/original/supported/material__ALL__pooled.joblib",
+  "input_columns": [
+    "acc_rms",
+    "acc_peak"
+  ],
+  "labels": {
+    "0": "Sandpaper",
+    "1": "Filament A",
+    "2": "Filament B"
+  },
+  "runtime": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "model_sha256": "826a87063ec44c4480c0211c6a6fc6bb6e543ffcf285bd532b662dfcdc64954d",
+  "status": "RESEARCH_SUPPORTED",
+  "view": "material_imu_time",
+  "model": "svc_rbf",
+  "format": "pipeline_dict",
+  "fallback": "abstain",
+  "required_columns": [
+    "acc_rms",
+    "acc_peak"
+  ]
+}

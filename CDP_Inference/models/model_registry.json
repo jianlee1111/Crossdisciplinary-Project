@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "stage": "STEP01_STAGED",
+  "deployment_authorized": false,
+  "targets": {
+    "temperature": {
+      "model": "models/temperature/model.joblib",
+      "contract": "models/temperature/contract.json",
+      "sha256": "03a7c6e5e30043f40ded08f2c50b05eea44251f11161e8353939cf1260618a8c",
+      "contract_sha256": "97da7791bfd8817e55110261737c1cb4fc3cd5cd6ecf8a1d6f604f5e10a018aa",
+      "runtime_group": "core"
+    },
+    "material": {
+      "model": "models/material/model.joblib",
+      "contract": "models/material/contract.json",
+      "sha256": "826a87063ec44c4480c0211c6a6fc6bb6e543ffcf285bd532b662dfcdc64954d",
+      "contract_sha256": "bd9b3c0a35057cd7463670f50a2d088d7e8de70ad4ea2ea19a7235eb424d575b",
+      "runtime_group": "core"
+    },
+    "content": {
+      "model": "models/content/model.joblib",
+      "contract": "models/content/contract.json",
+      "sha256": "4707f65263e19f11b93f305eb84b3801bab508d26166fbefbf2ed3c1443fa3c0",
+      "contract_sha256": "24af5b66939dabd210b07b773cdeee6382b8840134277e47ac6fc8143145b6d2",
+      "runtime_group": "content"
+    },
+    "stiffness": {
+      "model": "models/stiffness/model.joblib",
+      "contract": "models/stiffness/contract.json",
+      "sha256": "bc11c0433147df8f96b2f9e67289ed6f9e5c01bc61e7d49d42fad45ae0875e6f",
+      "contract_sha256": "76e75b703c211654a6abd1ccf3cc3a1db21ee246ea138c572f734c6bf2742d4d",
+      "runtime_group": "core"
+    },
+    "weight": {
+      "model": "models/weight/model.joblib",
+      "contract": "models/weight/contract.json",
+      "sha256": "f148a440044f62f0f92cb3bf52c9bd4259ee51f0a2a34ca57ce2eb68d8133dd0",
+      "contract_sha256": "c831f1b509cc119bf92fc266fb2c9cc968ba8f87c5cf5da95a139a265b243024",
+      "runtime_group": "core"
+    }
+  },
+  "runtimes": {
+    "core": {
+      "python": "3.13.17",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "sklearn": "1.9.1",
+      "joblib": "1.6.0"
+    },
+    "content": {
+      "python": "3.13.17",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "sklearn": "1.10.0",
+      "joblib": "1.6.0"
+    }
+  },
+  "fixtures_sha256": "fd5d47db8d374a2d5cf029e7a8d09d5ed8097506939e72fd6250c21b3f008a4c",
+  "schedule_sha256": "c08d3033a0780520a4158f967e41bce11f51b81bd77bb51c28565c63c0d8e879",
+  "sensor_contract_sha256": "f7680b12c98f1d2173e53526ef0fc341c2017d6196fe56de49e742aad53c9937"
+}

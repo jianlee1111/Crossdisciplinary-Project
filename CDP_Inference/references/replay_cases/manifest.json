@@ -1,0 +1,1147 @@
+{
+  "scope": "archived replay only; separate physical experiments, no fresh evaluation",
+  "cases": [
+    {
+      "group": "core",
+      "case": "T049",
+      "path": "core/T049",
+      "targets": {
+        "temperature": {
+          "x": [
+            23.4375,
+            0.0631250000000003,
+            0.3137459999999983,
+            0.0389558911196398,
+            -0.0195436177109074,
+            0.0625,
+            8.2657521875,
+            0.5875,
+            3.99998400006404
+          ],
+          "prediction": 25.94780399286344
+        },
+        "material": {
+          "x": [
+            0.1357712343224604,
+            1.5153499432969266
+          ],
+          "prediction": 0
+        },
+        "stiffness": {
+          "x": [
+            4.0,
+            522.0,
+            483.825,
+            7.083034307413738,
+            0.0797471195159414,
+            38.56523299999958,
+            0.021475731,
+            0.021475731030399,
+            -205.175,
+            -71.0,
+            78.13852682895936,
+            1.1714303703811584
+          ],
+          "prediction": 0
+        },
+        "weight": {
+          "x": [
+            -48.34931506849315,
+            0.625841523918485,
+            -47.0,
+            50.0,
+            -5.224315068493148,
+            5.261667563419909
+          ],
+          "prediction": 34.31343065031574
+        }
+      },
+      "robot": "robot/T049_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T050",
+      "path": "core/T050",
+      "targets": {
+        "temperature": {
+          "x": [
+            24.4,
+            0.1,
+            0.3499939999999991,
+            -0.0064902115176424,
+            0.0082735118955586,
+            0.1,
+            -0.4933695250000003,
+            -0.0428571428571428,
+            3.007482616750474
+          ],
+          "prediction": 23.37936023769669
+        },
+        "material": {
+          "x": [
+            0.2143978987705389,
+            2.037803157287278
+          ],
+          "prediction": 1
+        },
+        "stiffness": {
+          "x": [
+            -9.0,
+            521.0,
+            487.5675,
+            6.695180636099373,
+            0.0151772571648319,
+            -91.34813150002014,
+            0.010737866,
+            0.0107378655151997,
+            -203.0125,
+            -59.0,
+            87.44219429857647,
+            -25.52281662659313
+          ],
+          "prediction": 0
+        },
+        "weight": {
+          "x": [
+            -43.71917808219178,
+            2.7241767656447173,
+            -41.0,
+            51.0,
+            -4.854594748858446,
+            5.566707215771501
+          ],
+          "prediction": 36.194019520032896
+        }
+      },
+      "robot": "robot/T050_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T051",
+      "path": "core/T051",
+      "targets": {
+        "temperature": {
+          "x": [
+            27.125,
+            1.3760923276983097,
+            2.875,
+            0.1948192531023372,
+            0.1195463019859984,
+            3.375,
+            45.062681375,
+            3.0375,
+            4.002497558476469
+          ],
+          "prediction": 38.0523731933708
+        },
+        "material": {
+          "x": [
+            0.0677468606898753,
+            0.1981534090673183
+          ],
+          "prediction": 2
+        },
+        "stiffness": {
+          "x": [
+            -26.0,
+            527.0,
+            480.9975,
+            15.728715578520708,
+            0.6264825126925689,
+            -175.80883949999497,
+            0.032213597,
+            0.0322135965455983,
+            -180.6875,
+            -62.0,
+            70.35282399271546,
+            158.8924196489086
+          ],
+          "prediction": 1
+        },
+        "weight": {
+          "x": [
+            -40.35616438356164,
+            0.4929603894642899,
+            -39.0,
+            45.0,
+            -4.5019977168949765,
+            4.528906423024039
+          ],
+          "prediction": 38.75356539839196
+        }
+      },
+      "robot": "robot/T051_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T052",
+      "path": "core/T052",
+      "targets": {
+        "temperature": {
+          "x": [
+            26.6625,
+            1.5864080659392428,
+            1.8375,
+            0.1973913907746924,
+            0.0751951875452982,
+            2.3375,
+            29.5086484875,
+            2.111309523809523,
+            3.0009002700810115
+          ],
+          "prediction": 35.08576585229321
+        },
+        "material": {
+          "x": [
+            0.0735384963622609,
+            0.2195431028864273
+          ],
+          "prediction": 2
+        },
+        "stiffness": {
+          "x": [
+            35.0,
+            536.0,
+            481.025,
+            15.436462515744983,
+            0.283042216577794,
+            55.82752400000035,
+            0.016873789,
+            0.0184077694546274,
+            -186.8525,
+            -62.0,
+            71.4644369162033,
+            132.48015387935976
+          ],
+          "prediction": 1
+        },
+        "weight": {
+          "x": [
+            -40.773972602739725,
+            0.5204127437975787,
+            -38.0,
+            46.0,
+            -6.90938926940639,
+            6.928960203385143
+          ],
+          "prediction": 41.24091921104316
+        }
+      },
+      "robot": "robot/T052_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T053",
+      "path": "core/T053",
+      "targets": {
+        "temperature": {
+          "x": [
+            24.5,
+            0.25,
+            0.0,
+            0.0129780337733495,
+            -0.0947295661479141,
+            0.25,
+            1.187191625000001,
+            0.05,
+            3.006590446258179
+          ],
+          "prediction": 25.104172198451117
+        },
+        "material": {
+          "x": [
+            0.1159479396587585,
+            1.2066997836454605
+          ],
+          "prediction": 0
+        },
+        "stiffness": {
+          "x": [
+            -14.0,
+            531.0,
+            483.9475,
+            15.426105916594764,
+            0.1450905002955541,
+            -200.23603750000063,
+            0.023009712,
+            0.0230097118182843,
+            -219.8275,
+            -75.0,
+            86.40944823194972,
+            61.074611192143045
+          ],
+          "prediction": 0
+        },
+        "weight": {
+          "x": [
+            -56.66438356164384,
+            0.5646843858476975,
+            -56.0,
+            58.0,
+            -12.237300228310502,
+            12.25032184611606
+          ],
+          "prediction": 35.71293987786108
+        }
+      },
+      "robot": "robot/T053_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T054",
+      "path": "core/T054",
+      "targets": {
+        "temperature": {
+          "x": [
+            24.65,
+            0.35,
+            0.1,
+            -0.0311701748899061,
+            -0.0012865577193375,
+            0.1,
+            1.4123211000000002,
+            0.0624999999999999,
+            5.010843465258823
+          ],
+          "prediction": 25.38405146338286
+        },
+        "material": {
+          "x": [
+            0.1112640183177933,
+            0.9788605044897872
+          ],
+          "prediction": 0
+        },
+        "stiffness": {
+          "x": [
+            43.0,
+            575.0,
+            484.53,
+            16.436060963625074,
+            0.5790643466220992,
+            67.82964900000113,
+            0.015339808,
+            0.016873788666742,
+            -239.7075,
+            -83.0,
+            94.35246124903156,
+            211.79407301766375
+          ],
+          "prediction": 0
+        },
+        "weight": {
+          "x": [
+            -48.65068493150685,
+            0.6783588753348356,
+            -47.0,
+            54.0,
+            -7.265268264840188,
+            7.296868761588045
+          ],
+          "prediction": 37.88691782765125
+        }
+      },
+      "robot": "robot/T054_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T055",
+      "path": "core/T055",
+      "targets": {
+        "temperature": {
+          "x": [
+            25.75,
+            1.0000019999920002,
+            2.25,
+            0.1000030200130502,
+            0.0571457846142231,
+            2.25,
+            33.46874749999999,
+            2.380952380952381,
+            3.0000120000479917
+          ],
+          "prediction": 36.23669361312254
+        },
+        "material": {
+          "x": [
+            0.2199955750817629,
+            2.427401465688155
+          ],
+          "prediction": 1
+        },
+        "stiffness": {
+          "x": [
+            -1.0,
+            501.0,
+            485.115,
+            4.668166128149254,
+            -0.07983649676812,
+            -39.0753899999998,
+            0.018407769,
+            0.0184077694546278,
+            -207.9725,
+            -67.0,
+            83.36993908927845,
+            -35.35634725880728
+          ],
+          "prediction": 0
+        },
+        "weight": {
+          "x": [
+            -56.273972602739725,
+            1.649078397436952,
+            -52.0,
+            61.0,
+            -12.648972602739724,
+            12.7560169122557
+          ],
+          "prediction": 37.98056040174668
+        }
+      },
+      "robot": "robot/T055_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T056",
+      "path": "core/T056",
+      "targets": {
+        "temperature": {
+          "x": [
+            26.3625,
+            0.8875,
+            1.3875020000000002,
+            0.1259712521824144,
+            0.0233057063981947,
+            1.8875,
+            27.028244887500005,
+            1.8041666666666671,
+            3.000012000048002
+          ],
+          "prediction": 35.37926877150974
+        },
+        "material": {
+          "x": [
+            0.2407533740158173,
+            2.501828123442936
+          ],
+          "prediction": 1
+        },
+        "stiffness": {
+          "x": [
+            -10.0,
+            503.0,
+            484.7,
+            7.657022920169432,
+            -0.1146949202431921,
+            -34.28828299999725,
+            0.015339808,
+            0.0153398078788566,
+            -210.145,
+            -67.0,
+            85.14043677947629,
+            -63.36244430883045
+          ],
+          "prediction": 0
+        },
+        "weight": {
+          "x": [
+            -56.33561643835616,
+            1.229084731634886,
+            -53.0,
+            58.0,
+            -12.502283105022826,
+            12.56255277066239
+          ],
+          "prediction": 36.30706722733009
+        }
+      },
+      "robot": "robot/T056_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T057",
+      "path": "core/T057",
+      "targets": {
+        "temperature": {
+          "x": [
+            25.5125,
+            -0.0114080615797373,
+            0.4875,
+            0.0623415066515612,
+            -0.003764534249168,
+            0.2375,
+            5.971509062499999,
+            0.4041666666666667,
+            3.0009122773323087
+          ],
+          "prediction": 27.02569693283921
+        },
+        "material": {
+          "x": [
+            0.0581945354441083,
+            0.2075521795838341
+          ],
+          "prediction": 2
+        }
+      },
+      "robot": "robot/T057_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T058",
+      "path": "core/T058",
+      "targets": {
+        "temperature": {
+          "x": [
+            25.2625,
+            -0.0125,
+            -0.0125,
+            -0.0090914522371059,
+            -0.0311689501134863,
+            0.2375,
+            3.1905832125,
+            0.2499999999999999,
+            4.001184350567791
+          ],
+          "prediction": 25.35020472171246
+        },
+        "material": {
+          "x": [
+            0.0733704564938177,
+            0.1743155855051415
+          ],
+          "prediction": 2
+        }
+      },
+      "robot": "robot/T058_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T059",
+      "path": "core/T059",
+      "targets": {
+        "temperature": {
+          "x": [
+            25.1375,
+            0.3625,
+            -0.1375,
+            0.0669227639003684,
+            -0.0052654469168988,
+            -0.1375,
+            0.4397201749999998,
+            0.0124999999999999,
+            3.005650623171562
+          ],
+          "prediction": 23.37036580961505
+        },
+        "material": {
+          "x": [
+            0.0994827316851656,
+            1.298706360633534
+          ],
+          "prediction": 0
+        },
+        "stiffness": {
+          "x": [
+            8.0,
+            502.0,
+            489.6575,
+            4.523847228852893,
+            0.0727134617150341,
+            5.172493499999675,
+            0.012271846,
+            0.0138058270909708,
+            -226.2775,
+            -106.0,
+            65.95817230449916,
+            33.14197766428621
+          ],
+          "prediction": 1
+        },
+        "weight": {
+          "x": [
+            -44.75342465753425,
+            3.895135082743173,
+            -36.0,
+            48.0,
+            -6.284674657534247,
+            7.393863189420661
+          ],
+          "prediction": 35.281831633036624
+        }
+      },
+      "robot": "robot/T059_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T060",
+      "path": "core/T060",
+      "targets": {
+        "temperature": {
+          "x": [
+            25.0375,
+            -0.2875,
+            0.2125,
+            -0.0272651332196847,
+            0.058444226347265,
+            0.2125,
+            0.290290312499999,
+            0.05,
+            3.9911555991922016
+          ],
+          "prediction": 23.28145191033385
+        },
+        "material": {
+          "x": [
+            0.1030200615306445,
+            1.7118537774953213
+          ],
+          "prediction": 0
+        },
+        "stiffness": {
+          "x": [
+            2.0,
+            503.0,
+            486.9125,
+            5.647994666251022,
+            -0.1416252379891449,
+            -16.720460000000543,
+            0.012271846,
+            0.012271846303085,
+            -223.895,
+            -102.0,
+            66.61812047033449,
+            -53.58630494720703
+          ],
+          "prediction": 1
+        },
+        "weight": {
+          "x": [
+            -49.68493150684932,
+            3.78126858588442,
+            -42.0,
+            58.0,
+            -10.830764840182653,
+            11.471855087209438
+          ],
+          "prediction": 39.218236473259616
+        }
+      },
+      "robot": "robot/T060_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T037_weight",
+      "path": "weight/T037",
+      "targets": {
+        "weight": {
+          "x": [
+            -51.15441176470589,
+            0.540678719304404,
+            -50.0,
+            53.0,
+            -10.48774509803922,
+            10.501672758134976
+          ],
+          "prediction": 37.08976125277147
+        }
+      },
+      "robot": "robot/T037_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T038_weight",
+      "path": "weight/T038",
+      "targets": {
+        "weight": {
+          "x": [
+            -39.4041095890411,
+            3.1286978496757376,
+            -32.0,
+            50.0,
+            -10.3728595890411,
+            10.834434285578892
+          ],
+          "prediction": 44.988702385819686
+        }
+      },
+      "robot": "robot/T038_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T039_weight",
+      "path": "weight/T039",
+      "targets": {
+        "weight": {
+          "x": [
+            -39.136986301369866,
+            0.5443374379809734,
+            -38.0,
+            45.0,
+            -7.324486301369866,
+            7.344685345563993
+          ],
+          "prediction": 41.66914500383363
+        }
+      },
+      "robot": "robot/T039_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T040_weight",
+      "path": "weight/T040",
+      "targets": {
+        "weight": {
+          "x": [
+            -38.48630136986301,
+            0.5133332033575817,
+            -38.0,
+            51.0,
+            -5.090468036529678,
+            5.116285352538467
+          ],
+          "prediction": 44.12417827242887
+        }
+      },
+      "robot": "robot/T040_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T041_weight",
+      "path": "weight/T041",
+      "targets": {
+        "weight": {
+          "x": [
+            -54.23287671232877,
+            0.5738728785110524,
+            -53.0,
+            56.0,
+            -10.826626712328768,
+            10.841825309826817
+          ],
+          "prediction": 36.14043095544836
+        }
+      },
+      "robot": "robot/T041_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T042_weight",
+      "path": "weight/T042",
+      "targets": {
+        "weight": {
+          "x": [
+            -48.28767123287671,
+            0.6077006304881872,
+            -46.0,
+            56.0,
+            -4.798087899543376,
+            4.83641887640435
+          ],
+          "prediction": 38.18517569621855
+        }
+      },
+      "robot": "robot/T042_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T045_weight",
+      "path": "weight/T045",
+      "targets": {
+        "weight": {
+          "x": [
+            -55.67808219178082,
+            0.629578370619068,
+            -54.0,
+            57.0,
+            -12.48016552511416,
+            12.496035389634558
+          ],
+          "prediction": 36.60014623764455
+        }
+      },
+      "robot": "robot/T045_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T046_weight",
+      "path": "weight/T046",
+      "targets": {
+        "weight": {
+          "x": [
+            -57.1986301369863,
+            0.6151051030993689,
+            -56.0,
+            64.0,
+            -14.354880136986305,
+            14.368052687650568
+          ],
+          "prediction": 40.43903556535939
+        }
+      },
+      "robot": "robot/T046_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T047_weight",
+      "path": "weight/T047",
+      "targets": {
+        "weight": {
+          "x": [
+            -39.16438356164384,
+            0.951044107271769,
+            -35.0,
+            51.0,
+            -5.341466894977174,
+            5.425472650757113
+          ],
+          "prediction": 44.63968261623102
+        }
+      },
+      "robot": "robot/T047_robot.csv"
+    },
+    {
+      "group": "core",
+      "case": "T048_weight",
+      "path": "weight/T048",
+      "targets": {
+        "weight": {
+          "x": [
+            -49.21917808219178,
+            2.0221145540390624,
+            -43.0,
+            54.0,
+            -11.396261415525116,
+            11.5742698050738
+          ],
+          "prediction": 39.98542289520456
+        }
+      },
+      "robot": "robot/T048_robot.csv"
+    },
+    {
+      "group": "content",
+      "case": "T061",
+      "path": "content/T061",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            62.61184883383969,
+            0.2761589384921066,
+            0.9632889949348001,
+            60.0,
+            62.95968429610185,
+            0.018147749391188177
+          ],
+          "prediction": 1
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T062",
+      "path": "content/T062",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            61.75455726557592,
+            0.2857912612777713,
+            0.9550623922752336,
+            60.0,
+            62.56340201787179,
+            0.01707270988411652
+          ],
+          "prediction": 1
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T063",
+      "path": "content/T063",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            61.794714046187636,
+            0.23979888663665624,
+            0.9769539398252391,
+            60.0,
+            61.298499447375164,
+            0.022370985756929297
+          ],
+          "prediction": 2
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T064",
+      "path": "content/T064",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            63.455815946272836,
+            0.31982239398173945,
+            0.9476877398335877,
+            60.0,
+            64.04888941164437,
+            0.021530869389246143
+          ],
+          "prediction": 1
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T065",
+      "path": "content/T065",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            62.76232286236466,
+            0.28257230302942443,
+            0.9647474276024464,
+            60.0,
+            62.29907908104917,
+            0.032270594090415175
+          ],
+          "prediction": 1
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T066",
+      "path": "content/T066",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            62.70999349860366,
+            0.28246054178393515,
+            0.9647072422086741,
+            60.0,
+            62.114765273814136,
+            0.026376986078057878
+          ],
+          "prediction": 1
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T067",
+      "path": "content/T067",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            63.30613664663406,
+            0.3453308341904725,
+            0.9348748642938656,
+            60.0,
+            64.59958185174969,
+            0.02589722313991083
+          ],
+          "prediction": 0
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T068",
+      "path": "content/T068",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            62.10467190438475,
+            0.2851550976332327,
+            0.9568274524435284,
+            60.0,
+            61.958501484889986,
+            0.02567144721703936
+          ],
+          "prediction": 1
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T069",
+      "path": "content/T069",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            82.64331800095405,
+            0.6724184080575563,
+            0.7546823279972167,
+            60.0,
+            90.98419019130252,
+            0.1219668718679024
+          ],
+          "prediction": 0
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T070",
+      "path": "content/T070",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            61.812893206926496,
+            0.2523788362937657,
+            0.9703476944977192,
+            60.0,
+            61.37718936689053,
+            0.014092074720874601
+          ],
+          "prediction": 2
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T071",
+      "path": "content/T071",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            61.07375124598256,
+            0.23624776347793114,
+            0.9746468768712302,
+            60.0,
+            61.913607266432,
+            0.01644156241825144
+          ],
+          "prediction": 2
+        }
+      },
+      "standalone": true
+    },
+    {
+      "group": "content",
+      "case": "T072",
+      "path": "content/T072",
+      "targets": {
+        "content": {
+          "x": [
+            60.0,
+            61.69055859410223,
+            0.2427292195316563,
+            0.9784296640772657,
+            60.0,
+            62.01274507506579,
+            0.00782583577239766
+          ],
+          "prediction": 2
+        }
+      },
+      "standalone": true
+    }
+  ],
+  "raw_sha256": {
+    "content/T068/content/T068_content.csv": "c370c77b4dd9a5b3f06aaafeaf164c7c32a056e3873a53ce2df5fc96af5b1d7e",
+    "content/T065/content/T065_content.csv": "4216280ae65c3a3d3f659cc17a595abb553c283b4f2fc79760e9568bfecee304",
+    "content/T066/content/T066_content.csv": "9396a057ca98b3bb053f9c6a86429225f9081b981192bf54e137e8b28d983094",
+    "content/T061/content/T061_content.csv": "556a19eb373ef15c9a2a76149a574aa21f8530623ee570c96cfe5d5c8d3c1819",
+    "content/T071/content/T071_content.csv": "28d7e70d1fccf63abdf8881b577d6d6ed806ccc5a827083303f985fc178a532e",
+    "content/T070/content/T070_content.csv": "a1cbd7bfd7d0f9a81509f3a6c0c3d346880e4b8c94bbc441e32b4e178b580291",
+    "content/T072/content/T072_content.csv": "8b9acdd3ecb67c074d9af60ed7885a0caaa4381b046c2b910833eb0ed0431462",
+    "content/T063/content/T063_content.csv": "7b104143d4ff85ba5d41898ab5cf48ff6905ab9423ddb77942721dc5b632a18d",
+    "content/T062/content/T062_content.csv": "cc3714938172f7cf150ae71d35b68ef5dcec3c407a7176c65b39ff82a3ce2584",
+    "content/T069/content/T069_content.csv": "020fa41e11f5147c68c1d600996c8a267ef5574028af46c1e49acc79f5246be8",
+    "content/T064/content/T064_content.csv": "a86fceadc6ad066bbdd79c761bcde0e8c6d6ee3f30483a394041197e40170fde",
+    "content/T067/content/T067_content.csv": "f16d4c2932ae118762340e976db65a53dfa6de96317760170c4944f7fd2915de",
+    "core/T055/stiffness/T055_stiffness_fsr.csv": "8948a87921f79f8e9dcecb2076ebcc16dad4144c409ad520401c9c890dce4f52",
+    "core/T055/robot/T055_robot.csv": "73fc0f096aeef50854d9c70e6cbedf887689438b73b094e0fe84ed24d35cc300",
+    "core/T055/material/T055_material_imu.csv": "bde31672590cb2f7f3e45fea888ea02092ac928a7c81858aeae32449a67c229d",
+    "core/T055/material/T055_material_fsr.csv": "c82098114ecf66a14f4e3ef76bef1a4830d0fc851146a141d9e1d8f9e6900671",
+    "core/T055/temperature/T055_temperature.csv": "ee9af3838a794e99bad8c1658dc475ca75e82401b9f60f873e2fd5e2df7ff0fa",
+    "core/T053/stiffness/T053_stiffness_fsr.csv": "679c48ed1262449902faffd58d514aeb651d92a065d03e698382832936d947fd",
+    "core/T053/robot/T053_robot.csv": "c9e9c3598ec5472a63a1aca7b8819e2a5a4aed35f299e7ecd74dda8f500ae1e0",
+    "core/T053/material/T053_material_imu.csv": "3e71f4b2ea5bb1dd48f16418b8080003f93b67bfa0685af35c8006d5c2ba8164",
+    "core/T053/material/T053_material_fsr.csv": "324a375193da458a73a6377b6c33ed585010d45ecd2ee603b23a4a79408a899f",
+    "core/T053/temperature/T053_temperature.csv": "fefc16ea90865cf7b50f326947f6e021269d5df2276c7fe1e76c4d39d0129d41",
+    "core/T059/stiffness/T059_stiffness_fsr.csv": "8c543a87e9ddeb82f79ee463cb26e9f9788308ba1ee2cb458ec099a185204142",
+    "core/T059/robot/T059_robot.csv": "01abc834bc77baed9e8b0f2e7f0b84ed7ffdfcf1989fbd9db063750cd0478e28",
+    "core/T059/material/T059_material_fsr.csv": "ec11bbbcb8a5131a699e97403e94351be1a924a6b552d871bc7e4c851a154f93",
+    "core/T059/material/T059_material_imu.csv": "2d73afca23e34dd1afd5a0d57793f1e6da11cbc02829392770d00d2c1a178be2",
+    "core/T059/temperature/T059_temperature.csv": "bcca26559b5e0c13b104d89fe6d48ca4ff62a1a2418aa65f18b703e102b2c43b",
+    "core/T050/stiffness/T050_stiffness_fsr.csv": "5aaeaa676f3b764d72c41a66efe4811065ef11947ece7b29e48800ff25648736",
+    "core/T050/robot/T050_robot.csv": "0b3508305729616c9ff2a5adbfb0026bd7c6e89e5b7cc893f7ac7c0b72e9d537",
+    "core/T050/material/T050_material_imu.csv": "2590c9db9b37e55d51f0e5c1cb7d5319d969a0104041d6ee5873a13fabf874e6",
+    "core/T050/material/T050_material_fsr.csv": "67f294c53553f3ec1b9aab091c761cef22633e16bd12dec73f0a82fa4e35a31a",
+    "core/T050/temperature/T050_temperature.csv": "dd436a51bf573df39e4e88acd3dbc40c7b2b8e462e5ccd68dba8accae8f843bf",
+    "core/T058/stiffness/T058_stiffness_fsr.csv": "bb0650afa1d4150aab268244ef776ccfd3b1236ea1d4795d3e007d7f78146751",
+    "core/T058/robot/T058_robot.csv": "4b30cad1186170e3ea1f5c6266af7261b56ffd906519601759b27d1b2fb80bfb",
+    "core/T058/material/T058_material_imu.csv": "a118a465fb4b345691fd2a054b27931742661a3dc469326ec279d50c5d323aa5",
+    "core/T058/material/T058_material_fsr.csv": "ba14d10e10528a2e4aa23ca8f778ad07377ac6699cddf06940c4674bbc2ce457",
+    "core/T058/temperature/T058_temperature.csv": "8d743d675014c455434ed23745e800b1402817b289f8e0dd08a31b70218ebbe9",
+    "core/T056/stiffness/T056_stiffness_fsr.csv": "0aa750f286bea592f73725e626640ec7f46ebe0c16c2fc1282da1ff12e387c66",
+    "core/T056/robot/T056_robot.csv": "770b328da171824f01ec0cc9c8b5512b39d701df1a31dbbd7106f97ab9964961",
+    "core/T056/material/T056_material_imu.csv": "af5efaaa9d825fd38636ea1fa0a097d9025d0f1c35c4c0844acb12e0aea76069",
+    "core/T056/material/T056_material_fsr.csv": "67387e1501bb91d2ad30bb6fb6fcb4fd7a69cce046b29842806ad703fd8816ea",
+    "core/T056/temperature/T056_temperature.csv": "709faea96969498b7d52bebb56491c4948d81303a76e92740035678487b15ccd",
+    "core/T057/stiffness/T057_stiffness_fsr.csv": "fcd7bc003a1e6a5a66fd060c15c8280475d6914b21450f2e75ba8e702c14fabb",
+    "core/T057/robot/T057_robot.csv": "f29782fda5d2f52ef61642676ac094f355cbfe3d35c21398f3c7452ab7c13ea6",
+    "core/T057/material/T057_material_fsr.csv": "e76559b67808296547777c57deb05c191b6b96d583ba176360fa181c670401a3",
+    "core/T057/material/T057_material_imu.csv": "a34554766bcc8f35d461a2a3e1439741cf72e2e1e9e28eb69fd0a5c49520562a",
+    "core/T057/temperature/T057_temperature.csv": "cfefd4e1b6865aa99ce4c7a367d9111a9d4bd2fbbcbb010f8832a45e7fd94877",
+    "core/T049/stiffness/T049_stiffness_fsr.csv": "2b5bff6101d63ac0de2b93ec679c722f4b166f2adf08c7d74e229f2e337a5438",
+    "core/T049/robot/T049_robot.csv": "da85f6f787dd27b3ef9ef0ad3dddb229dd6f1f3dd91d76518b90067723c0711b",
+    "core/T049/material/T049_material_imu.csv": "d1bd8eddb1e57c93af78df558ad53cebbfbc6001d280db3848ce6386f3c182dc",
+    "core/T049/material/T049_material_fsr.csv": "35a087df9c3c1c04d25fad3a571c370ec8a854f49185cd8f103ab1a67e4c923a",
+    "core/T049/temperature/T049_temperature.csv": "6a9906fb9b0de8e19ea3b7edc5972cb0b0a1968315c6bb5440e3a7000eba269f",
+    "core/T060/stiffness/T060_stiffness_fsr.csv": "0e37a7f7d60fe7f372730a7058f5fab79bbcc0957fa1eb559d4416a3c04f7e10",
+    "core/T060/robot/T060_robot.csv": "c7122c5a7624238335fcadc0d8d56c76ca3ecfbe7b91a9c76a45da2f0f1f6530",
+    "core/T060/material/T060_material_fsr.csv": "d7760069027fba9694ebff70b16b6da1111cec6792e448c2869f9b82a00b8866",
+    "core/T060/material/T060_material_imu.csv": "cbe78caf613e3dc6e99b55e51f0edcef5819c1bdbbc5104dda4faa42dfd112ae",
+    "core/T060/temperature/T060_temperature.csv": "21551984d2a2f612950b56bcea7049894c9909ed13564ed92eb87a1546344b62",
+    "core/T054/stiffness/T054_stiffness_fsr.csv": "457c38e898bb632132d4ce03d88f3ad81415b3fe640bcc4794335b92e4d53882",
+    "core/T054/robot/T054_robot.csv": "4739d3c141de17fd3621f9f3a319633b6c19c1c558fce25c3cc0f31a5609b9b0",
+    "core/T054/material/T054_material_fsr.csv": "fb49653465ef382ba81dc061320b20b38bcff138a447809f654eb77cb9dd946d",
+    "core/T054/material/T054_material_imu.csv": "b40dc78a05a545f0d9c852ca6e894f03a6e660dae129ff8fe0d69258f374c074",
+    "core/T054/temperature/T054_temperature.csv": "dec701c8d463671a51cd4fd325cb2bf99ec96f964f452d793220421162ada0db",
+    "core/T051/stiffness/T051_stiffness_fsr.csv": "f08418d31759b37052a28910f1cb8f912ef471755c2e493711ac4979b59e4cf8",
+    "core/T051/robot/T051_robot.csv": "24735c2e77fd449112f778b44f7e1ca35d3a50945ecf3ad288fefea5b162019b",
+    "core/T051/material/T051_material_fsr.csv": "fa347ac8e641d4517959eed1baa3585e9848f45711df2814eb3a3aa0e8816cb4",
+    "core/T051/material/T051_material_imu.csv": "18f6d7536635357d2582723c6a1aabfa26a1c3cbe16ee03c6acd5317b30b056d",
+    "core/T051/temperature/T051_temperature.csv": "9b68b730015b4d4f34c95aaa42546b6ba93d5d45fa8cc6d77b2a9b791293b3bd",
+    "core/T052/stiffness/T052_stiffness_fsr.csv": "932d461e0dbe6ae244eadba6df7d1bf778c5ac0f63880df06e82d64fd461582b",
+    "core/T052/robot/T052_robot.csv": "ac91a0d06ca88efcc47d7d5004c7c40b9b88ffb5b7934c75f323d32d2fbb2e93",
+    "core/T052/material/T052_material_imu.csv": "fd019a95a463c259df7b32b10b136ce4658abc453e3a3a38b297f8cba4004d07",
+    "core/T052/material/T052_material_fsr.csv": "363a23cc60d0cedae17e1833a92ae4395d67e1a7960d577be46a588e6f42946f",
+    "core/T052/temperature/T052_temperature.csv": "020ac4a712df2461c8604c98a0484445abf638f276401e092beef147c2b40748",
+    "weight/T042/robot/T042_robot.csv": "9af7a36863cb16f286fb391e830696274af24df5748d563cf4592ae56bda90f6",
+    "weight/T039/robot/T039_robot.csv": "2d0143702f7a5d6ea97ae748acd9dc0ec12404c6a8387f4db51e9ba798f392a6",
+    "weight/T046/robot/T046_robot.csv": "df01e3ad4e72a9451885bb0b38126430cc60354ce8d2898cd8e8346baeabbf8b",
+    "weight/T048/robot/T048_robot.csv": "c7bd114dad57c506b061a6b2154bbf626deb42f24df18380efb593cc817979a3",
+    "weight/T041/robot/T041_robot.csv": "0a4d762b1205b652110e40d52b2f8c032d963272be779942bb7f42c4cde06aeb",
+    "weight/T047/robot/T047_robot.csv": "8e0855b387f41b39dd3f461f45c3d6b2634f7dea807f4973186eb28837c07b14",
+    "weight/T045/robot/T045_robot.csv": "d49ca2ef98925315ed64ece21fafe611734db6e3cfb94e7c245e3e971fc9ed89",
+    "weight/T038/robot/T038_robot.csv": "ea8edfd8223c9c622dbfb2825e067e5e38862197e58c3774cbf87dfc0449ba25",
+    "weight/T037/robot/T037_robot.csv": "95a14b673ff34b47ffabf987b3ed7fa675ae00dd41084dab702bdbb03cc5ffb2",
+    "weight/T040/robot/T040_robot.csv": "2042875d58ee79750507d66be7559fbb7829c490537d302645bceca3f1d55ac5"
+  }
+}

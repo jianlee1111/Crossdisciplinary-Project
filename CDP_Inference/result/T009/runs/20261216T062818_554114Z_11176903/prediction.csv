@@ -1,0 +1,2 @@
+﻿trial_id,run_id,time_utc,coverage,temperature,temperature_status,material,material_status,content,content_status,stiffness,stiffness_status,weight,weight_status
+T009,20261216T062818_554114Z_11176903,2026-12-16T06:28:18.549875+00:00,5,17.310200502124097,PREDICTED,Sandpaper,PREDICTED,Honey,PREDICTED,Filament A,PREDICTED,34.40224824070428,PREDICTED

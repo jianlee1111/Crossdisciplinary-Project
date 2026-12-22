@@ -1,0 +1,49 @@
+{
+  "supported_outputs": [
+    "temperature",
+    "material",
+    "stiffness"
+  ],
+  "exploratory_outputs": [
+    "content",
+    "weight"
+  ],
+  "default_exploratory_enabled": false,
+  "labels": {
+    "material": {
+      "0": "Sandpaper",
+      "1": "Filament A",
+      "2": "Filament B"
+    },
+    "content": {
+      "0": "Water",
+      "1": "Cooking Oil",
+      "2": "Honey"
+    },
+    "stiffness": {
+      "0": "Filament A",
+      "1": "Filament B"
+    }
+  },
+  "units": {
+    "temperature": "degC",
+    "weight": "g"
+  },
+  "cup_labels": {
+    "CUP_A": 0,
+    "CUP_B": 1
+  },
+  "temperature_routing": {
+    "router": "temperature__router",
+    "cup_A": "temperature__ALL__CUP_A",
+    "cup_B": "temperature__ALL__CUP_B",
+    "fallback": "temperature__ALL__pooled"
+  },
+  "robot_identity_policy": "BLOCK stiffness, weight and temperature router; use pooled temperature fallback if temperature features are available",
+  "missing_required_policy": "ABSTAIN",
+  "sensor_processing_profile": "baseline",
+  "feature_profile": "domain_development",
+  "feature_set": "extended",
+  "inference_implemented": false,
+  "deployment_authorized": false
+}

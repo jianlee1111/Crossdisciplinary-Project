@@ -1,0 +1,53 @@
+{
+  "target": "content",
+  "source_run": "data/training/profile_content_development/20261215T021853_328951Z_ba3a1dc6",
+  "source_path": "reference.joblib",
+  "input_columns": [
+    "shake_dominant_frequency_welch_v1",
+    "shake_spectral_centroid_welch_v1",
+    "shake_spectral_entropy_welch_v1",
+    "shake_band_50_150_fraction_welch_v1",
+    "stop_dominant_frequency_welch_v1",
+    "stop_spectral_centroid_welch_v1",
+    "stop_band_5_50_fraction_welch_v1"
+  ],
+  "labels": {
+    "0": "Water",
+    "1": "Cooking Oil",
+    "2": "Honey"
+  },
+  "runtime": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "joblib": "1.6.0"
+  },
+  "model_sha256": "4707f65263e19f11b93f305eb84b3801bab508d26166fbefbf2ed3c1443fa3c0",
+  "view": "reference_rf7",
+  "model": "reference_rf",
+  "status": "FROZEN_NEW_REFERENCE_EXPLORATORY",
+  "format": "pipeline",
+  "fallback": "abstain",
+  "required_columns": [
+    "shake_dominant_frequency_welch_v1",
+    "shake_spectral_centroid_welch_v1",
+    "shake_spectral_entropy_welch_v1",
+    "shake_band_50_150_fraction_welch_v1",
+    "stop_dominant_frequency_welch_v1",
+    "stop_spectral_centroid_welch_v1",
+    "stop_band_5_50_fraction_welch_v1"
+  ],
+  "acquisition": {
+    "sensor": "C",
+    "channel": "piezo1",
+    "placement": "POS_V2",
+    "sample_hz": 500,
+    "phases": {
+      "shake": 3.5,
+      "shake_stop": 2.0
+    }
+  },
+  "processing_config": "references/content/configs/content_research.json"
+}

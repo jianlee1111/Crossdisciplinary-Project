@@ -1,0 +1,2 @@
+﻿trial_id,run_id,time_utc,coverage,temperature,temperature_status,material,material_status,content,content_status,stiffness,stiffness_status,weight,weight_status
+T011,20261216T070826_486132Z_6f3eafb3,2026-12-16T07:08:26.484966+00:00,5,21.569375107772075,PREDICTED,Sandpaper,PREDICTED,Cooking Oil,PREDICTED,Filament A,PREDICTED,35.59440118655434,PREDICTED

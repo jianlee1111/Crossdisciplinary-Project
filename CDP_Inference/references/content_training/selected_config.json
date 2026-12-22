@@ -1,0 +1,86 @@
+{
+  "candidate": {
+    "view": "baseline_content_time",
+    "algo": "logistic",
+    "param": 0.1,
+    "k": "all",
+    "feature_columns": [
+      "shake_rms",
+      "shake_std",
+      "shake_peak",
+      "stop_rms",
+      "stop_std",
+      "stop_peak",
+      "shake_energy",
+      "stop_energy_ratio",
+      "shake_ac_rms",
+      "shake_ac_peak",
+      "stop_ac_rms",
+      "stop_ac_peak",
+      "stop_to_shake_ac_power_ratio",
+      "stop_decay_log_rms_slope",
+      "stop_early_rms",
+      "stop_late_rms",
+      "stop_late_early_ratio"
+    ],
+    "selected_features": [
+      "shake_rms",
+      "shake_std",
+      "shake_peak",
+      "stop_rms",
+      "stop_std",
+      "stop_peak",
+      "shake_energy",
+      "stop_energy_ratio",
+      "shake_ac_rms",
+      "shake_ac_peak",
+      "stop_ac_rms",
+      "stop_ac_peak",
+      "stop_to_shake_ac_power_ratio",
+      "stop_decay_log_rms_slope",
+      "stop_early_rms",
+      "stop_late_rms",
+      "stop_late_early_ratio"
+    ]
+  },
+  "reference": {
+    "view": "reference_rf7",
+    "algo": "reference_rf",
+    "param": 4,
+    "k": "all",
+    "feature_columns": [
+      "shake_dominant_frequency_welch_v1",
+      "shake_spectral_centroid_welch_v1",
+      "shake_spectral_entropy_welch_v1",
+      "shake_band_50_150_fraction_welch_v1",
+      "stop_dominant_frequency_welch_v1",
+      "stop_spectral_centroid_welch_v1",
+      "stop_band_5_50_fraction_welch_v1"
+    ],
+    "selected_features": [
+      "shake_dominant_frequency_welch_v1",
+      "shake_spectral_centroid_welch_v1",
+      "shake_spectral_entropy_welch_v1",
+      "shake_band_50_150_fraction_welch_v1",
+      "stop_dominant_frequency_welch_v1",
+      "stop_spectral_centroid_welch_v1",
+      "stop_band_5_50_fraction_welch_v1"
+    ]
+  },
+  "labels": {
+    "0": "Water",
+    "1": "Cooking Oil",
+    "2": "Honey"
+  },
+  "train_n": 45,
+  "groups": 8,
+  "dummy_label": 1,
+  "runtime": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "joblib": "1.6.0"
+  }
+}

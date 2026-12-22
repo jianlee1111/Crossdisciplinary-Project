@@ -1,0 +1,110 @@
+{
+  "schedule": [
+    {
+      "phase": "open",
+      "start_s": 0,
+      "end_s": 3
+    },
+    {
+      "phase": "level",
+      "start_s": 3,
+      "end_s": 8
+    },
+    {
+      "phase": "reach_j3",
+      "start_s": 8,
+      "end_s": 14
+    },
+    {
+      "phase": "reach_j2",
+      "start_s": 14,
+      "end_s": 20
+    },
+    {
+      "phase": "j4_after",
+      "start_s": 20,
+      "end_s": 24
+    },
+    {
+      "phase": "pre_move",
+      "start_s": 24,
+      "end_s": 28
+    },
+    {
+      "phase": "settle",
+      "start_s": 28,
+      "end_s": 30
+    },
+    {
+      "phase": "approach",
+      "start_s": 30,
+      "end_s": 37.5
+    },
+    {
+      "phase": "hold",
+      "start_s": 37.5,
+      "end_s": 38.5
+    },
+    {
+      "phase": "lift",
+      "start_s": 38.5,
+      "end_s": 44.5
+    },
+    {
+      "phase": "lift_hold",
+      "start_s": 44.5,
+      "end_s": 47.5
+    },
+    {
+      "phase": "shake",
+      "start_s": 47.5,
+      "end_s": 51.0
+    },
+    {
+      "phase": "shake_stop",
+      "start_s": 51.0,
+      "end_s": 53.0
+    },
+    {
+      "phase": "lower",
+      "start_s": 53.0,
+      "end_s": 59.0
+    },
+    {
+      "phase": "release",
+      "start_s": 59.0,
+      "end_s": 62.0
+    },
+    {
+      "phase": "home",
+      "start_s": 62.0,
+      "end_s": 68.0
+    }
+  ],
+  "sample_hz": 500,
+  "baud": 460800,
+  "piezo_channel": "piezo1",
+  "labels": {
+    "0": "Water",
+    "1": "Cooking Oil",
+    "2": "Honey"
+  },
+  "cups": [
+    "CUP_A",
+    "CUP_B"
+  ],
+  "seed": 42,
+  "protocol_id": "CONTENT_SHAKE_68S_V2",
+  "sensor_placement_id": "POS_V2",
+  "record_phases": [
+    "shake",
+    "shake_stop"
+  ],
+  "default_port": "COM16",
+  "precheck_seconds": 5,
+  "min_precheck_hz": 475,
+  "max_precheck_hz": 525,
+  "count_warn_low": 0.8,
+  "count_warn_high": 1.2,
+  "gap_warn_ms": 6
+}

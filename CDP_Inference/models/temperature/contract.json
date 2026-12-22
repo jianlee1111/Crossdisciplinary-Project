@@ -1,0 +1,45 @@
+{
+  "target": "temperature",
+  "source_run": "20261212T105813_242757Z_10a4561d",
+  "source_path": "previous_export/temperature_alternative/temperature_material_candidate.joblib",
+  "input_columns": [
+    "T0",
+    "deltaT5",
+    "deltaT15",
+    "slope_0_5",
+    "slope_10_15",
+    "deltaT_contact_end",
+    "contact_delta_auc",
+    "contact_last5_mean",
+    "contact_max_abs_rate"
+  ],
+  "runtime": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "view": "baseline_temperature_time",
+  "model": "material_routed_ridge",
+  "unit": "degC",
+  "status": "POST_TEST_EXPLORATORY_NOT_INDEPENDENTLY_CONFIRMED",
+  "format": "experts_dict",
+  "model_sha256": "03a7c6e5e30043f40ded08f2c50b05eea44251f11161e8353939cf1260618a8c",
+  "fallback": "abstain",
+  "required_columns": [
+    "T0",
+    "deltaT5",
+    "deltaT15",
+    "slope_0_5",
+    "slope_10_15"
+  ],
+  "routing": {
+    "source": "material",
+    "expert_labels": [
+      0,
+      1,
+      2
+    ],
+    "pooled_allowed": false
+  }
+}

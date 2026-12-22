@@ -1,0 +1,105 @@
+{
+  "stage": "evaluation",
+  "split": "test",
+  "snapshot": {
+    "plan_sha256": "a5b5fca5b7a13b8fef3cd9749d4510dcf9efe3ba5e88c15463e6f9b8e9a311b2",
+    "config_sha256": "f7f23564beec44d2bfeaabab08420e4e40e94adeeed4b2a1fc24d943d6c5fa7d",
+    "source_sha256": {
+      "data/raw/content/T061_content.csv": "556a19eb373ef15c9a2a76149a574aa21f8530623ee570c96cfe5d5c8d3c1819",
+      "data/metadata/acquisition_runs/T061.json": "84197e16c6138a648124e734d690332f51154abf9d69e9be9b7cb25a8c6b06bc",
+      "data/raw/content/T062_content.csv": "cc3714938172f7cf150ae71d35b68ef5dcec3c407a7176c65b39ff82a3ce2584",
+      "data/metadata/acquisition_runs/T062.json": "8558665d4197983028b1e1cc379704a849f10ba85b1be0b840e52316500ca5eb",
+      "data/raw/content/T063_content.csv": "7b104143d4ff85ba5d41898ab5cf48ff6905ab9423ddb77942721dc5b632a18d",
+      "data/metadata/acquisition_runs/T063.json": "ce373681029d1ac999ee631221f9b6cc952bb44d4099fc90e2054eab4c579062",
+      "data/raw/content/T064_content.csv": "a86fceadc6ad066bbdd79c761bcde0e8c6d6ee3f30483a394041197e40170fde",
+      "data/metadata/acquisition_runs/T064.json": "81e8ee6fa9736abdf6374ca55e552f7c35d39d132cdfbf163c56ad7462c2715f",
+      "data/raw/content/T065_content.csv": "4216280ae65c3a3d3f659cc17a595abb553c283b4f2fc79760e9568bfecee304",
+      "data/metadata/acquisition_runs/T065.json": "8f8f667991f9b96c16809276eb144c88c55488beca91be5ed041c53a2f6d161d",
+      "data/raw/content/T066_content.csv": "9396a057ca98b3bb053f9c6a86429225f9081b981192bf54e137e8b28d983094",
+      "data/metadata/acquisition_runs/T066.json": "fe38877bf6c61fdc2d3b6e006ef586d0c43945c772c0c52cbd0dc72c670dcde9",
+      "data/raw/content/T067_content.csv": "f16d4c2932ae118762340e976db65a53dfa6de96317760170c4944f7fd2915de",
+      "data/metadata/acquisition_runs/T067.json": "522bcbf3b6d5c96cf8554ec38a5f0fdad92540d71787405b981da667a54cd71b",
+      "data/raw/content/T068_content.csv": "c370c77b4dd9a5b3f06aaafeaf164c7c32a056e3873a53ce2df5fc96af5b1d7e",
+      "data/metadata/acquisition_runs/T068.json": "09eb0b37384368151db7662561abf21fcd89de0f9f0ac220c7307842d2e35aa9",
+      "data/raw/content/T069_content.csv": "020fa41e11f5147c68c1d600996c8a267ef5574028af46c1e49acc79f5246be8",
+      "data/metadata/acquisition_runs/T069.json": "03cceb04443907141721bd12614cb6e3b3240ca6444c2d204c979f42183e5b1e",
+      "data/raw/content/T070_content.csv": "a1cbd7bfd7d0f9a81509f3a6c0c3d346880e4b8c94bbc441e32b4e178b580291",
+      "data/metadata/acquisition_runs/T070.json": "0987c5eb22fa99e8834aefb02a3a97f63dc62e3e77215ececdb5422f7c311a3b",
+      "data/raw/content/T071_content.csv": "28d7e70d1fccf63abdf8881b577d6d6ed806ccc5a827083303f985fc178a532e",
+      "data/metadata/acquisition_runs/T071.json": "348ac12a9c600730a166980d86158addf28b76cb80d5bacde20dbf3981ff0089",
+      "data/raw/content/T072_content.csv": "8b9acdd3ecb67c074d9af60ed7885a0caaa4381b046c2b910833eb0ed0431462",
+      "data/metadata/acquisition_runs/T072.json": "9ef0fd7ae1d051c12a15433e4e3cd248810cdb48e61452147583a9f23f2ae5e9"
+    }
+  },
+  "code_sha256": {
+    "configs/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "configs/content_research.json": "c334ae9974e05dd5304c413ceb129cb4bc29bf9e330c2b650b985759f872707f",
+    "configs/data_schema.py": "8accbbedb5d14e3a98af682f176c5916dec2885ef1a0241ae7f1cdfc33dee257",
+    "configs/experiment_schedule.json": "f7f23564beec44d2bfeaabab08420e4e40e94adeeed4b2a1fc24d943d6c5fa7d",
+    "configs/experiment_schedule.py": "e15c5fd9f001079207fb9938ec73cafd7cf2d225112856fdc3301f6ec0bb1631",
+    "src/acquisition/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acquisition/arduino_serial.py": "33fb1eb7aeb95ba16bcf9cfefc940f956f701afd414db7020e16092070ccd80b",
+    "src/acquisition/csv_writer.py": "0a6d9e43629e7bd411a9c4286ce0176b43adf153a1716705106429858f5d6e43",
+    "src/acquisition/raw_main.py": "3016249e02f3988bafdeb7f8a23d5dc909bde3ab7d89cea84f7f83029e32b37f",
+    "src/acquisition/trial_manager.py": "00733a0e351f52b3ac0842d75dca0a243ac43e89f835595cb93daf6480c450a1",
+    "src/eda/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/eda/advanced.py": "904711dbe6f1ffd68f626cba3279159f829afaaf14c39fa5863ce7e4945621d9",
+    "src/eda/content_preview.py": "24a9dc505cefe845ee74b9378e1ad4ed9bf0cd71e977a6a6fef12a5367d1826b",
+    "src/feature_extraction/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/feature_extraction/analysis.py": "ea6d93f06e253c15b876fa3b09df3c00f220f68525fcb28a5dd8a9b3dcb01bb6",
+    "src/feature_extraction/content.py": "2f10de6f01515cde287df16b609a4dfd9fd08901a72e49b8c426de7594705ad1",
+    "src/feature_extraction/content_math.py": "b65d52c5e4f2ab03e94d8ba310199e5cfe2267ceb20ff068b97086434e17748b",
+    "src/preprocessing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/preprocessing/arduino_clock.py": "be7165e8fbc5587fa9c6829a3688cb1e8915545cabd7c868422ee981f2c3cf1b",
+    "src/preprocessing/content.py": "f812c8ca5833f4ba98033c4d93cfec6bb881a8fa917d628699cab939c863a4cf",
+    "src/research/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/research/common.py": "1f85676a9e49e4f7efc147552c3e7bc5d7f0c99bca71485ea2893838f9503362",
+    "src/research/workflow.py": "d953a80d109b7e46304509d5169d8443c1bcab0a063caa1f074195b00efdd6d2",
+    "src/signal_processing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/signal_processing/content.py": "6ff342b3c74fc19ca22125d77da6c04bddbdf6f81598ac8ed10f192ff551a4b4",
+    "src/signal_processing/reference_kernel.py": "1ac7e805bd3acdc050313f311850cfe29ce3ec855a124634778f39bf32bbc3a3",
+    "src/training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/training/profile_content_development.py": "1c8d28907e00e2ccc4da72f7e14ca36cf90780cc51b4f02d20ee6b8e6feabbda",
+    "src/training/profile_content_evaluation.py": "27a41dc02c9d680204bb2e9ac6c05616b34dec32724f753ce455d87ec6672c74",
+    "src/training/profile_content_export.py": "cd162b50bf05e71617ac3d6b3923667339ad289f0c6b84e50ea869c4c0f9e89b",
+    "src/training/result_analysis.py": "5f8da07d066bb70d926fbfe0eb68b790347f7c12076b1ad736a76d690170da1f",
+    "src/training/validation_gate.py": "b773eb7eaf06002b7245a1280fd5a2c6df6e8fd4bcaab0294e9d18fbbec6ce92"
+  },
+  "runtime": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "joblib": "1.6.0"
+  },
+  "candidate": {
+    "path": "data/training/profile_content_development/20261215T021853_328951Z_ba3a1dc6",
+    "manifest_sha256": "3e2367b9271640e38c520b1af2967d1d7f85db5b1b39d5f570e016c50f4a11fd"
+  },
+  "processed": {
+    "path": "data/processed/content/test/20261215T053110_066039Z_cb502d5c",
+    "manifest_sha256": "d3356059ffd2cab39dfc81d8e042b4b4722c2908f94aebdae0c37f67e8d67b63"
+  },
+  "validation": {
+    "path": "data/evaluation/content/validation/20261215T022012_520558Z_c13ba99c",
+    "manifest_sha256": "9a5d00358e2c891b14f2812aec6458ce93909dc5bac29b6c66164534459da0fe"
+  },
+  "approval": {
+    "path": "data/evaluation/content/approval/20261215T053055_326800Z_44e87cbd",
+    "manifest_sha256": "0986406574c4c10a3e5b79e19109066727562f840b868abbe29eb3598f454e99"
+  },
+  "model_refit": false,
+  "model_reselected": false,
+  "artifact_sha256": {
+    "candidate_class_report.json": "30db75717c014d4203cd3e9183c2bcb67d5c2d26533865ea0a566d1091e8990b",
+    "external_features.csv": "e3fd39b2b6836d96bec8dbd2e58a69a78769f98f19381f2c0d2b9fd54b8c80b5",
+    "figures/candidate_confusion.png": "b77d8c682aaec05547e8dfcd85ae90247a381411b7705d59ccbda1deb76a6231",
+    "figures/reference_confusion.png": "6f61515f2a3832dd62b088fc21f35f62745d667696ea5cd37fee65e1f731052e",
+    "metrics.csv": "5222f226578cca886916c8fb3886110a07d68a88523572a448d711a02b870782",
+    "prediction_audit.csv": "c5700c07729dd3505def9e66a686951a487b2fe894814fdb48a76ec8865731a5",
+    "predictions.csv": "35230af6e9ab0a70a507197e5f927982ebb7ab9e22d0a9cef89ae0149e50658c",
+    "reference_class_report.json": "467513b6bfb65c4168883fa8b7c1bb5998d2b84cb7fe175e25b58f268e74accb",
+    "subgroup_metrics.csv": "065457f98c36264cf6a60655d5676f679d5669dce11f4493112da061940e3090"
+  }
+}

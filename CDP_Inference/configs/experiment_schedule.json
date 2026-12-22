@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "steps": [
+    {
+      "phase": "open",
+      "duration": 3.0
+    },
+    {
+      "phase": "level",
+      "duration": 5.0
+    },
+    {
+      "phase": "reach_j3",
+      "duration": 6.0
+    },
+    {
+      "phase": "reach_j2",
+      "duration": 6.0
+    },
+    {
+      "phase": "j4_after",
+      "duration": 4.0
+    },
+    {
+      "phase": "pre_move",
+      "duration": 4.0
+    },
+    {
+      "phase": "settle",
+      "duration": 2.0
+    },
+    {
+      "phase": "approach",
+      "duration": 7.5
+    },
+    {
+      "phase": "hold",
+      "duration": 25.0
+    },
+    {
+      "phase": "squeeze",
+      "duration": 20.0
+    },
+    {
+      "phase": "squeeze_hold",
+      "duration": 6.0
+    },
+    {
+      "phase": "retreat_open",
+      "duration": 3.0
+    },
+    {
+      "phase": "retreat",
+      "duration": 3.4
+    },
+    {
+      "phase": "tip_close",
+      "duration": 4.0
+    },
+    {
+      "phase": "rub_settle",
+      "duration": 1.0
+    },
+    {
+      "phase": "rub",
+      "duration": 18.0
+    },
+    {
+      "phase": "release2",
+      "duration": 3.0
+    },
+    {
+      "phase": "advance",
+      "duration": 3.4
+    },
+    {
+      "phase": "regrip",
+      "duration": 4.0
+    },
+    {
+      "phase": "regrip_hold",
+      "duration": 2.0
+    },
+    {
+      "phase": "lift",
+      "duration": 6.0
+    },
+    {
+      "phase": "lift_hold",
+      "duration": 3.0
+    },
+    {
+      "phase": "shake",
+      "duration": 3.5
+    },
+    {
+      "phase": "shake_stop",
+      "duration": 2.0
+    },
+    {
+      "phase": "lower",
+      "duration": 6.0
+    },
+    {
+      "phase": "release",
+      "duration": 3.0
+    },
+    {
+      "phase": "home",
+      "duration": 6.0
+    }
+  ],
+  "windows": [
+    {
+      "name": "temperature_baseline",
+      "sensor": "T",
+      "phase": "hold",
+      "output": "temperature",
+      "csv_phase": "temp_baseline",
+      "start_offset": 0.0,
+      "end_offset": 5.0
+    },
+    {
+      "name": "temperature_contact",
+      "sensor": "T",
+      "phase": "hold",
+      "output": "temperature",
+      "csv_phase": "temp_contact",
+      "start_offset": 5.0,
+      "end_offset": 25.0
+    },
+    {
+      "name": "stiffness_fsr",
+      "sensor": "A",
+      "phase": "squeeze",
+      "output": "stiffness_fsr",
+      "csv_phase": "squeeze",
+      "start_offset": 0.0,
+      "end_offset": 8.0
+    },
+    {
+      "name": "material_fsr_settle",
+      "sensor": "A",
+      "phase": "rub_settle",
+      "output": "material_fsr",
+      "csv_phase": "rub_settle",
+      "start_offset": 0.0,
+      "end_offset": 1.0
+    },
+    {
+      "name": "material_imu_settle",
+      "sensor": "B",
+      "phase": "rub_settle",
+      "output": "material_imu",
+      "csv_phase": "rub_settle",
+      "start_offset": 0.0,
+      "end_offset": 1.0
+    },
+    {
+      "name": "material_fsr_rub",
+      "sensor": "A",
+      "phase": "rub",
+      "output": "material_fsr",
+      "csv_phase": "rub",
+      "start_offset": 0.0,
+      "end_offset": 18.0
+    },
+    {
+      "name": "material_imu_rub",
+      "sensor": "B",
+      "phase": "rub",
+      "output": "material_imu",
+      "csv_phase": "rub",
+      "start_offset": 0.0,
+      "end_offset": 18.0
+    },
+    {
+      "name": "content",
+      "sensor": "A",
+      "phase": "shake",
+      "output": "content",
+      "csv_phase": "shake",
+      "start_offset": 0.0,
+      "end_offset": 3.5
+    },
+    {
+      "name": "content_stop",
+      "sensor": "A",
+      "phase": "shake_stop",
+      "output": "content",
+      "csv_phase": "shake_stop",
+      "start_offset": 0.0,
+      "end_offset": 2.0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "acquisition": {
+    "port": "COM3",
+    "baud_rate": 460800,
+    "precheck_seconds": 5,
+    "schedule": "configs/experiment_schedule.json",
+    "piezo_channel": "piezo1",
+    "sensor_placement_id": "POS_V2",
+    "protocol_id": "P002",
+    "manual_robot_start": true
+  },
+  "visualization": {
+    "enabled": true,
+    "theme": "dark",
+    "display_all_sensors": true,
+    "refresh_hz": 20,
+    "window_seconds": 5
+  },
+  "models": {
+    "temperature": "material",
+    "material": "rbf_svm",
+    "content": "new_rf7",
+    "stiffness": "random_forest",
+    "weight": "joint4"
+  },
+  "execution": {
+    "mode": "normal",
+    "fallback": "abstain",
+    "continuous": true,
+    "manual_robot_import": true,
+    "controls": [
+      "enter",
+      "button"
+    ]
+  },
+  "output": {
+    "raw_directory": "raw",
+    "result_directory": "result",
+    "save_summary": true,
+    "save_intermediate": false,
+    "debug": false
+  },
+  "runtime": {
+    "core_python": "C:/Users/jian1/Crossdisciplinary-Project/CDP_Inference/.venv-core/Scripts/python.exe",
+    "content_python": "C:/Users/jian1/Crossdisciplinary-Project/CDP_Inference/.venv-content/Scripts/python.exe",
+    "strategy": "isolated"
+  }
+}

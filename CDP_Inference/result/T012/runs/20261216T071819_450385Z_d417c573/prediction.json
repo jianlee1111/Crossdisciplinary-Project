@@ -1,0 +1,45 @@
+{
+  "trial_id": "T012",
+  "time_utc": "2026-12-16T07:18:19.449114+00:00",
+  "targets": {
+    "material": {
+      "status": "PREDICTED",
+      "value": 2,
+      "label": "Filament B",
+      "model_sha256": "826a87063ec44c4480c0211c6a6fc6bb6e543ffcf285bd532b662dfcdc64954d",
+      "research_status": "RESEARCH_SUPPORTED"
+    },
+    "temperature": {
+      "status": "PREDICTED",
+      "value": 24.837899310639944,
+      "material_route": 2,
+      "unit": "degC",
+      "model_sha256": "03a7c6e5e30043f40ded08f2c50b05eea44251f11161e8353939cf1260618a8c",
+      "research_status": "POST_TEST_EXPLORATORY_NOT_INDEPENDENTLY_CONFIRMED"
+    },
+    "stiffness": {
+      "status": "PREDICTED",
+      "value": 1,
+      "label": "Filament B",
+      "model_sha256": "bc11c0433147df8f96b2f9e67289ed6f9e5c01bc61e7d49d42fad45ae0875e6f",
+      "research_status": "RESEARCH_SUPPORTED"
+    },
+    "weight": {
+      "status": "PREDICTED",
+      "value": 37.22536342714745,
+      "unit": "g",
+      "model_sha256": "f148a440044f62f0f92cb3bf52c9bd4259ee51f0a2a34ca57ce2eb68d8133dd0",
+      "research_status": "POST_TEST_EXPLORATORY_NOT_INDEPENDENTLY_CONFIRMED"
+    },
+    "content": {
+      "status": "PREDICTED",
+      "value": 1,
+      "label": "Cooking Oil",
+      "model_sha256": "4707f65263e19f11b93f305eb84b3801bab508d26166fbefbf2ed3c1443fa3c0",
+      "research_status": "FROZEN_NEW_REFERENCE_EXPLORATORY"
+    }
+  },
+  "coverage": 5,
+  "deployment_authorized": false,
+  "run_id": "20261216T071819_450385Z_d417c573"
+}

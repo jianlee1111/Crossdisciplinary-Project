@@ -1,0 +1,112 @@
+{
+  "core/configs/data_schema.py": {
+    "source_sha256": "bfab138bd62c92dded8e59ab7a5c92c0d879558341d190eeead7b1bc8939fcf6",
+    "vendored_sha256": "bfab138bd62c92dded8e59ab7a5c92c0d879558341d190eeead7b1bc8939fcf6"
+  },
+  "core/configs/signal_config.py": {
+    "source_sha256": "299b8223c5e3f0d2877183de9652ab194fdba585cc95a54255c76ba5d616a1b9",
+    "vendored_sha256": "299b8223c5e3f0d2877183de9652ab194fdba585cc95a54255c76ba5d616a1b9"
+  },
+  "core/configs/feature_config.py": {
+    "source_sha256": "9ef4da752d988fd32079e5514c64e1a5bd9f40a69c47269a174e62d427a19141",
+    "vendored_sha256": "9ca6cb203decd07119a9b3be8b331bfd13790aa56376beebbbd8bfd637c255cf"
+  },
+  "core/configs/processing_profiles.py": {
+    "source_sha256": "c1542caa23cfc982196e55a0f211c046d07671891759fc893e19db0e86b8f779",
+    "vendored_sha256": "c1542caa23cfc982196e55a0f211c046d07671891759fc893e19db0e86b8f779"
+  },
+  "core/src/preprocessing/arduino_clock.py": {
+    "source_sha256": "be7165e8fbc5587fa9c6829a3688cb1e8915545cabd7c868422ee981f2c3cf1b",
+    "vendored_sha256": "be7165e8fbc5587fa9c6829a3688cb1e8915545cabd7c868422ee981f2c3cf1b"
+  },
+  "core/src/preprocessing/quality_checks.py": {
+    "source_sha256": "6678b40d4c4e3ff77046c868e4af4d08d88b574c9d737d07f93439da06110c1f",
+    "vendored_sha256": "7009b37edf635075d8ad786b2b2c3eca5c29d22b9494fd14c537b79cbb4a88ce"
+  },
+  "core/src/preprocessing/temperature.py": {
+    "source_sha256": "a628ecf10daa268f6146f97bbecc64f7256985b188c89c8059fbfc1b72229a2c",
+    "vendored_sha256": "c681257077fdc674c6bbdb96cafdb36afeea653b699e59f427c286ceca413418"
+  },
+  "core/src/preprocessing/material.py": {
+    "source_sha256": "42e318bbb294289910346b005918bb691d025b621754c025dccce1a25f620a94",
+    "vendored_sha256": "52376bc2716133fb43190a2b609e6da8ac2abfd16cc3b72e908fc7508cfe41f0"
+  },
+  "core/src/preprocessing/stiffness.py": {
+    "source_sha256": "4c168024b40f43a8576f45e1016fac513dc4b2086c7ce11070b4985af78954b5",
+    "vendored_sha256": "fc2988f4d60a9372ac0dfcb8ab3a977745f761d0361971efda5bd90283706d3d"
+  },
+  "core/src/preprocessing/robot_csv_importer.py": {
+    "source_sha256": "f90c1fc217a6785ed9cfbf3bef35789f6cc2aca8cb56df56c2081a00d0c9a5c5",
+    "vendored_sha256": "f90c1fc217a6785ed9cfbf3bef35789f6cc2aca8cb56df56c2081a00d0c9a5c5"
+  },
+  "core/src/signal_processing/common.py": {
+    "source_sha256": "aa1ad76ad8899210cc363b4c8ab2ff1b0832355438b18666a23cdd770d998a94",
+    "vendored_sha256": "d5204fa2430e821c64dcd4d56143a10383e3b24969dce47a8ea6e0c4d173b888"
+  },
+  "core/src/signal_processing/temperature.py": {
+    "source_sha256": "3666c4b8eb8fde5fb2831f16e154e3ee25e43edeca4ecc28dccc3ebe2f85e60a",
+    "vendored_sha256": "7f925c5013a889e77a7d72dcc8aa607c9e36f6be2bd93343d29c596153941f27"
+  },
+  "core/src/signal_processing/material.py": {
+    "source_sha256": "7e26550adcae9843ddddab75782083eadd87cb1b276cf643e577b0d31b079d52",
+    "vendored_sha256": "83f9ba516229b93a40b0053833f79681782c08663093e5a31d402bb6034400ac"
+  },
+  "core/src/signal_processing/stiffness.py": {
+    "source_sha256": "572e318d52dc6b46e297208e3377dacf9fb53dd2f856e0de902e9ad0a52c4497",
+    "vendored_sha256": "1d12b34a55d8129e7d2c35adf2c928657f802e8226e973c846b9e000fd175ed2"
+  },
+  "core/src/signal_processing/content.py": {
+    "source_sha256": "70bb41a58bcd6b4e3f547f91e0899b54fea81946e6bf474ae1756e306128538e",
+    "vendored_sha256": "74870253988ea30960a5461f76f449af40d6be9e198275b3138a7ef38634f84b"
+  },
+  "core/src/signal_processing/weight.py": {
+    "source_sha256": "1d7328829c1ab6c0cf399e0a964eb4952b3dc89257b05bd4a1dc3e9a9443fdd1",
+    "vendored_sha256": "b29b4e804cde54062bb73d83965fb43c45f9e5d068b3ef1acf26af85bfc26a2a"
+  },
+  "core/src/signal_processing/validate_signals.py": {
+    "source_sha256": "558cdaca52c207c065c56058e92f72f1249cf4d11446ef3b2b04ba33c2a7b44d",
+    "vendored_sha256": "0c78e66a1cc6bb1aee43cf6587d50e8800992f01824a88eaf284818957af156d"
+  },
+  "core/src/signal_processing/alternative_core.py": {
+    "source_sha256": "40fce36e70bb540bd971f977fe516afecee3c33700457d4b6e2c05c2ef94d5a9",
+    "vendored_sha256": "37adc2c0811f2e01c1d33653c4e8b65bc198fa01f7a94f9881039671fad54aad",
+    "change": "Demo extension: optional min_support in [0.75,0.8], original default and feature calculations unchanged; inference adapter guards relaxed support."
+  },
+  "core/src/signal_processing/frequency.py": {
+    "source_sha256": "69083cd3444b63292cf111e3e7d77b697d08c47773542ced406307a914a52941",
+    "vendored_sha256": "244bfdf06368b274d5371ed3c056e7148cb9d4c4808eb6f892f625465449c754"
+  },
+  "core/src/signal_processing/adc_review.py": {
+    "source_sha256": "5a0edbd6155d70248399c0e6c43390cd337f7f901f72846981bab2a0c0af64c0",
+    "vendored_sha256": "5a0edbd6155d70248399c0e6c43390cd337f7f901f72846981bab2a0c0af64c0"
+  },
+  "core/src/feature_extraction/common.py": {
+    "source_sha256": "0c06e032dbb2c181b8e20c7ee536dc4c4451d35a6e3b9820e346e66f781fb36f",
+    "vendored_sha256": "182393e46f5843922dca83f1dc36932c84cddf39add61baa57745aacba89d9b8"
+  },
+  "core/src/feature_extraction/time_axis.py": {
+    "source_sha256": "83ccfbe93df9fbfa1304c1c2ede10e7d322a68d097db46e7d1597a169d8bd2a6",
+    "vendored_sha256": "83ccfbe93df9fbfa1304c1c2ede10e7d322a68d097db46e7d1597a169d8bd2a6"
+  },
+  "content/src/preprocessing/arduino_clock.py": {
+    "source_sha256": "be7165e8fbc5587fa9c6829a3688cb1e8915545cabd7c868422ee981f2c3cf1b",
+    "vendored_sha256": "be7165e8fbc5587fa9c6829a3688cb1e8915545cabd7c868422ee981f2c3cf1b"
+  },
+  "content/src/signal_processing/content.py": {
+    "source_sha256": "6ff342b3c74fc19ca22125d77da6c04bddbdf6f81598ac8ed10f192ff551a4b4",
+    "vendored_sha256": "6ff342b3c74fc19ca22125d77da6c04bddbdf6f81598ac8ed10f192ff551a4b4"
+  },
+  "content/src/signal_processing/reference_kernel.py": {
+    "source_sha256": "1ac7e805bd3acdc050313f311850cfe29ce3ec855a124634778f39bf32bbc3a3",
+    "vendored_sha256": "1ac7e805bd3acdc050313f311850cfe29ce3ec855a124634778f39bf32bbc3a3"
+  },
+  "content/src/feature_extraction/content_math.py": {
+    "source_sha256": "b65d52c5e4f2ab03e94d8ba310199e5cfe2267ceb20ff068b97086434e17748b",
+    "vendored_sha256": "b65d52c5e4f2ab03e94d8ba310199e5cfe2267ceb20ff068b97086434e17748b"
+  },
+  "content/src/preprocessing/content.py": {
+    "source_sha256": "f812c8ca5833f4ba98033c4d93cfec6bb881a8fa917d628699cab939c863a4cf",
+    "vendored_sha256": "ee22a98cbbb4f80fa8dc316c51f2d02c837fc8580d85a79503a37893b66d91a2",
+    "change": "Extract preprocess only; explicit dependencies"
+  }
+}

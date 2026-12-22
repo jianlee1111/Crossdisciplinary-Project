@@ -1,0 +1,91 @@
+{
+  "protocol_id": "P002",
+  "duration_s": 159.8,
+  "source": "configs(4).zip DEFAULT_CONFIG; matches 72/72 archived acquisition receipts in data(3).zip",
+  "schedule_sha256": "c08d3033a0780520a4158f967e41bce11f51b81bd77bb51c28565c63c0d8e879",
+  "windows": [
+    {
+      "output": "temperature",
+      "phase": "temp_baseline",
+      "start_s": 37.5,
+      "end_s": 42.5,
+      "stream": "T",
+      "nominal_samples": 20
+    },
+    {
+      "output": "temperature",
+      "phase": "temp_contact",
+      "start_s": 42.5,
+      "end_s": 62.5,
+      "stream": "T",
+      "nominal_samples": 80
+    },
+    {
+      "output": "stiffness_fsr",
+      "phase": "squeeze",
+      "start_s": 62.5,
+      "end_s": 70.5,
+      "stream": "A",
+      "nominal_samples": 400
+    },
+    {
+      "output": "material_fsr",
+      "phase": "rub_settle",
+      "start_s": 98.9,
+      "end_s": 99.9,
+      "stream": "A",
+      "nominal_samples": 50
+    },
+    {
+      "output": "material_imu",
+      "phase": "rub_settle",
+      "start_s": 98.9,
+      "end_s": 99.9,
+      "stream": "B",
+      "nominal_samples": 200
+    },
+    {
+      "output": "material_fsr",
+      "phase": "rub",
+      "start_s": 99.9,
+      "end_s": 117.9,
+      "stream": "A",
+      "nominal_samples": 900
+    },
+    {
+      "output": "material_imu",
+      "phase": "rub",
+      "start_s": 99.9,
+      "end_s": 117.9,
+      "stream": "B",
+      "nominal_samples": 3600
+    },
+    {
+      "output": "content",
+      "phase": "shake",
+      "start_s": 139.3,
+      "end_s": 142.8,
+      "stream": "C",
+      "nominal_samples": 1750
+    },
+    {
+      "output": "content",
+      "phase": "shake_stop",
+      "start_s": 142.8,
+      "end_s": 144.8,
+      "stream": "C",
+      "nominal_samples": 1000
+    }
+  ],
+  "stream_rates": {
+    "T": 4,
+    "A": 50,
+    "B": 200,
+    "C": 500
+  },
+  "frame_size": 26,
+  "baud": 460800,
+  "piezo_channel": "piezo1",
+  "piezo_placement": "POS_V2",
+  "robot_synchronized": false
+}

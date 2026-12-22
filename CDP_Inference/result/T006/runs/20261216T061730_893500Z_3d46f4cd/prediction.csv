@@ -1,0 +1,2 @@
+﻿trial_id,run_id,time_utc,coverage,temperature,temperature_status,material,material_status,content,content_status,stiffness,stiffness_status,weight,weight_status
+T006,20261216T061730_893500Z_3d46f4cd,2026-12-16T06:17:30.892456+00:00,5,24.08761332743156,PREDICTED,Sandpaper,PREDICTED,Water,PREDICTED,Filament A,PREDICTED,38.76863765364116,PREDICTED

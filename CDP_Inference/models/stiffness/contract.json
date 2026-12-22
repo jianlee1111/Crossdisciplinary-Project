@@ -1,0 +1,49 @@
+{
+  "target": "stiffness",
+  "source_run": "20261212T105813_242757Z_10a4561d",
+  "source_path": "previous_export/original/supported/stiffness__ALL__pooled.joblib",
+  "input_columns": [
+    "fsr_delta",
+    "fsr_max",
+    "fsr_mean",
+    "fsr_std",
+    "fsr_slope",
+    "fsr_auc",
+    "position_delta",
+    "position_range",
+    "gripper_effort_mean",
+    "gripper_effort_max",
+    "gripper_effort_std",
+    "stiffness_proxy"
+  ],
+  "labels": {
+    "0": "Filament A",
+    "1": "Filament B"
+  },
+  "runtime": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "model_sha256": "bc11c0433147df8f96b2f9e67289ed6f9e5c01bc61e7d49d42fad45ae0875e6f",
+  "status": "RESEARCH_SUPPORTED",
+  "view": "baseline_stiffness_time",
+  "model": "random_forest",
+  "format": "pipeline_dict",
+  "fallback": "abstain",
+  "required_columns": [
+    "fsr_delta",
+    "fsr_max",
+    "fsr_mean",
+    "fsr_std",
+    "fsr_slope",
+    "fsr_auc",
+    "position_delta",
+    "position_range",
+    "gripper_effort_mean",
+    "gripper_effort_max",
+    "gripper_effort_std",
+    "stiffness_proxy"
+  ]
+}

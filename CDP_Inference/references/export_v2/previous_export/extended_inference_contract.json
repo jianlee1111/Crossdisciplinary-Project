@@ -1,0 +1,68 @@
+{
+  "version": "extended_inference_contract_v1",
+  "original_contract": "original/inference_contract.json",
+  "original_bundle_inventory": "original/bundle_inventory.csv",
+  "original_feature_schema": "original/feature_schema.json",
+  "default_temperature_mode": "cup",
+  "available_temperature_modes": [
+    "cup",
+    "material",
+    "compare"
+  ],
+  "material_mode_default_enabled": false,
+  "material_mode_status": "POST_TEST_EXPLORATORY_NOT_INDEPENDENTLY_CONFIRMED",
+  "material_bundle": "temperature_alternative/temperature_material_candidate.joblib",
+  "material_bundle_sha256": "03a7c6e5e30043f40ded08f2c50b05eea44251f11161e8353939cf1260618a8c",
+  "material_classifier": "original/supported/material__ALL__pooled.joblib",
+  "material_classifier_sha256": "826a87063ec44c4480c0211c6a6fc6bb6e543ffcf285bd532b662dfcdc64954d",
+  "temperature_view": "baseline_temperature_time",
+  "temperature_columns": [
+    "T0",
+    "deltaT5",
+    "deltaT15",
+    "slope_0_5",
+    "slope_10_15",
+    "deltaT_contact_end",
+    "contact_delta_auc",
+    "contact_last5_mean",
+    "contact_max_abs_rate"
+  ],
+  "required_temperature_columns": [
+    "T0",
+    "deltaT5",
+    "deltaT15",
+    "slope_0_5",
+    "slope_10_15"
+  ],
+  "material_label_mapping": {
+    "0": "Sandpaper",
+    "1": "Filament_A",
+    "2": "Filament_B"
+  },
+  "material_experts": [
+    0,
+    1,
+    2
+  ],
+  "material_fallback": "candidate pooled Ridge when Material prediction unavailable; no true labels",
+  "thermal_unavailable": "ABSTAIN_THERMAL",
+  "robot_policy": "Original Cup and robot gates unchanged; Material route requires independently valid thermal and material views, not Robot Identity",
+  "compare_policy": "Emit both separately; no averaging or automatic selection",
+  "original_runtime": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "candidate_runtime": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "single_runtime_compatible": true,
+  "independent_confirmation": false,
+  "model_refit": false,
+  "deployment_authorized": false,
+  "inference_implemented": false
+}
